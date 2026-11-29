@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "be393d10bc383f803ace026b3ed527e9fdfa4782",
+    "commitTimestamp": "2026-11-29T03:33:05Z",
+    "commitMessage": "fix(core): keep dev HMR upgrades out of the proxy (#9003)",
+    "author": {
+      "name": "lanqing431",
+      "email": "xiaojiaxu6577@163.com",
+      "login": "lanqing431"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122183"
+      },
+      {
+        "name": "plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122229"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122246"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122250"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122258"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122267"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122285"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122316"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46220896913/job/141215122392"
+      }
+    ]
+  },
+  {
     "commitSha": "3eb5078c3dfd594dea89f933d348dd3372a4f62b",
     "commitTimestamp": "2026-11-29T01:06:37Z",
     "commitMessage": "feat(core): support the `css` option per environment (#8999)",
