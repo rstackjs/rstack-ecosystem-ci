@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "8cffcefd4225ff6964fb7dc5dd0d7c05f53dc612",
+    "commitTimestamp": "2026-11-30T07:43:02Z",
+    "commitMessage": "perf(core): load Rsbuild on demand for config helpers (#2205)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233756"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233779"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233799"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233816"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233851"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233852"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233908"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46375903747/job/141703233923"
+      }
+    ]
+  },
+  {
     "commitSha": "33aa3c5d0555d7c71ce2798233af21e702f8b05e",
     "commitTimestamp": "2026-11-30T06:57:43Z",
     "commitMessage": "perf(core): avoid scanning untouched mocks during bulk cleanup (#2198)",
