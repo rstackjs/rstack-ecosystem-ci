@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "33aa3c5d0555d7c71ce2798233af21e702f8b05e",
+    "commitTimestamp": "2026-11-30T06:57:43Z",
+    "commitMessage": "perf(core): avoid scanning untouched mocks during bulk cleanup (#2198)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307230"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307309"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307333"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307343"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307394"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307437"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307470"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46370610530/job/141686307508"
+      }
+    ]
+  },
+  {
     "commitSha": "5917ea7fb5874ca1d600015d6cf640d8b6d448f6",
     "commitTimestamp": "2026-11-30T06:15:14Z",
     "commitMessage": "fix(core): discard new snapshots from failed retry attempts (#2202)",
