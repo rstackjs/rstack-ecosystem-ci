@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "50beb641c38d74f9ff477e642ef54c1cc9eb4238",
+    "commitTimestamp": "2026-12-01T09:04:35Z",
+    "commitMessage": "fix(core): preserve module identity across circular mocks (#2212)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522851819"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852172"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852227"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852231"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852292"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852300"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852325"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/46613028705/job/142522852364"
+      }
+    ]
+  },
+  {
     "commitSha": "4cc6736931ba5bc99a29cd586e30ec000f4c3a14",
     "commitTimestamp": "2026-12-01T07:56:37Z",
     "commitMessage": "perf(core): speed up VM mock creation for plain functions (#2213)",
