@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "55b8972c2e35edfbcc0b10da399713949588d118",
+    "commitTimestamp": "2026-12-03T08:40:22Z",
+    "commitMessage": "fix(types): resolve type drift in browser, playwright, and doc gates (#2226)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738327"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738358"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738362"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738401"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738449"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738505"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738544"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47069129761/job/144123738590"
+      }
+    ]
+  },
+  {
     "commitSha": "98c7575c551a6eebce5bcb81ac0546aaf199a5d7",
     "commitTimestamp": "2026-12-03T07:38:59Z",
     "commitMessage": "perf(coverage-istanbul): try compact coverage metadata (#2210)",
