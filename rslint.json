@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "be3d9c7aec585510780cc5c211a916c26f7efc68",
+    "commitTimestamp": "2026-12-03T06:09:07Z",
+    "commitMessage": "fix(no-restricted-imports): match group patterns with gitignore semantics (#2670)",
+    "author": {
+      "name": "Richard Wellgood",
+      "email": "276347828+richardwellgood-byte@users.noreply.github.com",
+      "login": "richardwellgood-byte"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909945"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909948"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909949"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909950"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909967"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909968"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073909977"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073910026"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073910030"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47047942128/job/144073910099"
+      }
+    ]
+  },
+  {
     "commitSha": "d26055ea5a0f4a1016915de0695ad4aa91efefaf",
     "commitTimestamp": "2026-12-03T00:30:01Z",
     "commitMessage": "perf(linter): scale Program admission memory budget to host and container limits (#2666)",
