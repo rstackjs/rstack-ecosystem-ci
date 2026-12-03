@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "7a4c1ac3da8ae3c815c0c8cc3e28516b1b83aad1",
+    "commitTimestamp": "2026-12-03T08:18:09Z",
+    "commitMessage": "docs(config): split Markdown configuration into its own page (#3921)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130180997"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130181010"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130181143"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130181171"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130181304"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47071025885/job/144130181354"
+      }
+    ]
+  },
+  {
     "commitSha": "899a07a39694f980fe251e44d844248060c18355",
     "commitTimestamp": "2026-12-03T07:50:27Z",
     "commitMessage": "fix(shared): removeBase and withoutLang should not treat base/lang as a regular expression (#3919)",
