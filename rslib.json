@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "df7bdb0bc94154b31b6a1af340187e51cb7031a4",
+    "commitTimestamp": "2026-12-03T06:15:34Z",
+    "commitMessage": "fix(core): align bundleless CSS source maps with banners (#2062)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460728"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460810"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460864"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460880"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460889"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460939"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057460948"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47049473922/job/144057461268"
+      }
+    ]
+  },
+  {
     "commitSha": "0bf46cb8999406d2e0a0ffdc6b8798f9199abe4f",
     "commitTimestamp": "2026-12-03T05:28:11Z",
     "commitMessage": "fix(core): keep banners and footers out of bundleless CSS source maps (#2061)",
