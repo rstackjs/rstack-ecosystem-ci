@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "899a07a39694f980fe251e44d844248060c18355",
+    "commitTimestamp": "2026-12-03T07:50:27Z",
+    "commitMessage": "fix(shared): removeBase and withoutLang should not treat base/lang as a regular expression (#3919)",
+    "author": {
+      "name": "Moksh Upadhyay",
+      "email": "83757186+mokshupadhyay@users.noreply.github.com",
+      "login": "mokshupadhyay"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108293757"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108293848"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108293923"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108293929"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108294048"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47064608460/job/144108294203"
+      }
+    ]
+  },
+  {
     "commitSha": "80d548f5797c59cd31a541efc6fac27a3cf672ec",
     "commitTimestamp": "2026-12-03T07:06:41Z",
     "commitMessage": "fix(i18n): withoutLang should only strip a whole leading lang segment (#3918)",
