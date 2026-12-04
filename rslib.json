@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "ff10e3fec1d9d393de23a3c9777b3e855714e86f",
+    "commitTimestamp": "2026-12-04T06:23:01Z",
+    "commitMessage": "refactor(core): remove redundant new cache setting (#2067)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797513"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797746"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797748"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797782"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797798"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797806"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797817"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47281151771/job/144866797851"
+      }
+    ]
+  },
+  {
     "commitSha": "4284fe097f1c6884c4a90bd1331cfafa54aba8ce",
     "commitTimestamp": "2026-12-04T03:30:44Z",
     "commitMessage": "feat: upgrade Rsbuild to 2.3.8 and restrict built-in CSS to bundle mode (#2066)",
