@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "7f3f13fec9a38481c337407d16f8e04125ee24d0",
+    "commitTimestamp": "2026-12-04T11:20:20Z",
+    "commitMessage": "fix(no-constant-binary-expression): report the operand and align messages with ESLint (#2686)",
+    "author": {
+      "name": "Richard Wellgood",
+      "email": "276347828+richardwellgood-byte@users.noreply.github.com",
+      "login": "richardwellgood-byte"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034744954"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034744991"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034744994"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745046"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745048"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745078"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745079"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745128"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745149"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47324453602/job/145034745215"
+      }
+    ]
+  },
+  {
     "commitSha": "99d8982ac92401a76019461c2ba0261861392550",
     "commitTimestamp": "2026-12-04T09:06:42Z",
     "commitMessage": "ci: optimize Go tests with ParseCache, native Windows scheduler, and lighter test links (#2682)",
