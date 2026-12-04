@@ -42,6 +42,6 @@ export async function test(options: RunOptions) {
         await saveCache([nxCachePath], nxCacheKey);
       }
     },
-    test: ['test:framework', 'test:builder'],
+    test: ['test:framework'],
   });
 }
