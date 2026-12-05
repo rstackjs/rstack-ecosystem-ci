@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "163ce2a049f1eb669df12630def5b8df03e6e442",
+    "commitTimestamp": "2026-12-05T00:46:08Z",
+    "commitMessage": "fix(exhaustive-deps): do not treat a destructuring default as the variable's function (#2690)",
+    "author": {
+      "name": "Richard Wellgood",
+      "email": "276347828+richardwellgood-byte@users.noreply.github.com",
+      "login": "richardwellgood-byte"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861707"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861708"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861725"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861729"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861756"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861771"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861784"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861788"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861791"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47456779302/job/145485861849"
+      }
+    ]
+  },
+  {
     "commitSha": "3f222530b4199a705b4091798e268d5e6fe805c6",
     "commitTimestamp": "2026-12-05T00:28:38Z",
     "commitMessage": "fix(scopeanalysis): align automatic JSX runtime handling across rules and worker (#2693)",
