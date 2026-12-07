@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "70c21eb1798cb5b043e9ae6a5d5a29ab869eb204",
+    "commitTimestamp": "2026-12-07T11:57:02Z",
+    "commitMessage": "refactor(ssg-md): unify remarkSplitMdx around mdast-util-to-markdown (#3947)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376452"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376498"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376547"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376607"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376628"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47815166696/job/146615376703"
+      }
+    ]
+  },
+  {
     "commitSha": "0768980f0447e53cf41e55e3f3f82d72b601bf6c",
     "commitTimestamp": "2026-12-07T10:01:39Z",
     "commitMessage": "fix(route/localeRedirect): match regional locale variants before primary fallback (#3946)",
