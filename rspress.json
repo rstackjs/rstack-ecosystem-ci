@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "d7f93363155d1b92d77284c91dc1e58e22f6d744",
+    "commitTimestamp": "2026-12-07T03:53:23Z",
+    "commitMessage": "chore(deps): update rstack (#3942)",
+    "author": {
+      "name": "renovate[bot]",
+      "email": "29139614+renovate[bot]@users.noreply.github.com",
+      "login": "renovate[bot]"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503001"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503238"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503270"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503296"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503300"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47746849311/job/146390503545"
+      }
+    ]
+  },
+  {
     "commitSha": "e9bb30953691c9057a175c61dbecc80abce1913b",
     "commitTimestamp": "2026-12-04T09:18:43Z",
     "commitMessage": "docs(website): standardize option type and default labels (#3939)",
