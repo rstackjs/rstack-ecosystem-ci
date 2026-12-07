@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "2a0b1c1184ccd3f37a24d5311c757de33aec55a0",
+    "commitTimestamp": "2026-12-07T07:30:27Z",
+    "commitMessage": "fix(core): stop importStatementRegex backtracking on long whitespace runs (#3945)",
+    "author": {
+      "name": "Ofri Peretz",
+      "email": "ofriperetzdev@gmail.com",
+      "login": "ofri-peretz"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694394"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694410"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694424"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694436"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694451"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47772407081/job/146471694664"
+      }
+    ]
+  },
+  {
     "commitSha": "19de692e09560e5f8df63cbebee2ba8c59f6d829",
     "commitTimestamp": "2026-12-07T07:18:23Z",
     "commitMessage": "fix(theme/HoverGroup): match dropdown backgrounds with outline panel (#3904)",
