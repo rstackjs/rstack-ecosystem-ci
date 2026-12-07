@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "0768980f0447e53cf41e55e3f3f82d72b601bf6c",
+    "commitTimestamp": "2026-12-07T10:01:39Z",
+    "commitMessage": "fix(route/localeRedirect): match regional locale variants before primary fallback (#3946)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791220"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791225"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791301"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791351"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791396"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47796002974/job/146549791515"
+      }
+    ]
+  },
+  {
     "commitSha": "50d3a4b142af1572f682900fb2032480a9a94bd5",
     "commitTimestamp": "2026-12-07T08:46:09Z",
     "commitMessage": "chore(deps): update dependency mdast-util-to-markdown to ^2.2.6 (#3944)",
