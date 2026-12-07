@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "19de692e09560e5f8df63cbebee2ba8c59f6d829",
+    "commitTimestamp": "2026-12-07T07:18:23Z",
+    "commitMessage": "fix(theme/HoverGroup): match dropdown backgrounds with outline panel (#3904)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755474"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755482"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755492"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755497"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755506"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47770863101/job/146466755507"
+      }
+    ]
+  },
+  {
     "commitSha": "9e5b373ef19e97c1a33eaa10266395760aad46c6",
     "commitTimestamp": "2026-12-07T04:59:00Z",
     "commitMessage": "chore(deps): update dependency @swc-next/parser to ^0.9.1 (#3943)",
