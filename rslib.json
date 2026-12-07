@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "1b5ef2661690837846082fb91ad9511271499e18",
+    "commitTimestamp": "2026-12-07T04:07:29Z",
+    "commitMessage": "fix(core): preserve CLI entries when generated names collide (#2072)",
+    "author": {
+      "name": "Amiraslan Muradov",
+      "email": "70092128+aslanmuradov@users.noreply.github.com",
+      "login": "aslanmuradov"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452381"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452611"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452624"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452634"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452647"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452666"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452688"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47747465611/job/146392452709"
+      }
+    ]
+  },
+  {
     "commitSha": "9b70abdde4b688e7069fead79c76285e453087f6",
     "commitTimestamp": "2026-12-07T03:37:18Z",
     "commitMessage": "chore(deps): update all non-major dependencies (#2073)",
