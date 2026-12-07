@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "9e5b373ef19e97c1a33eaa10266395760aad46c6",
+    "commitTimestamp": "2026-12-07T04:59:00Z",
+    "commitMessage": "chore(deps): update dependency @swc-next/parser to ^0.9.1 (#3943)",
+    "author": {
+      "name": "renovate[bot]",
+      "email": "29139614+renovate[bot]@users.noreply.github.com",
+      "login": "renovate[bot]"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011740"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011794"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011808"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011815"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011830"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47753019578/job/146410011836"
+      }
+    ]
+  },
+  {
     "commitSha": "a4a1efe64a4f1a42141098a83e7ee4c0552449de",
     "commitTimestamp": "2026-12-07T04:57:45Z",
     "commitMessage": "chore(deps): update all patch dependencies (#3941)",
