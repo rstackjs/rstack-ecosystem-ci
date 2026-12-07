@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "09cb8e05ab50ebe628d0f7e48836ed53684a3282",
+    "commitTimestamp": "2026-12-07T06:01:10Z",
+    "commitMessage": "fix(core): expand watch globs from the watcher cwd (#9087)",
+    "author": {
+      "name": "Amiraslan Muradov",
+      "email": "70092128+aslanmuradov@users.noreply.github.com",
+      "login": "aslanmuradov"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181363"
+      },
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181374"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181424"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181491"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181512"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181522"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181552"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181607"
+      },
+      {
+        "name": "plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47760687084/job/146434181613"
+      }
+    ]
+  },
+  {
     "commitSha": "9f2fdba3c61fee0881b59714b53889cd2e4ad022",
     "commitTimestamp": "2026-12-07T05:00:49Z",
     "commitMessage": "chore(deps): update dependency preact to ^11.3.0 (#9091)",
