@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "50d3a4b142af1572f682900fb2032480a9a94bd5",
+    "commitTimestamp": "2026-12-07T08:46:09Z",
+    "commitMessage": "chore(deps): update dependency mdast-util-to-markdown to ^2.2.6 (#3944)",
+    "author": {
+      "name": "renovate[bot]",
+      "email": "29139614+renovate[bot]@users.noreply.github.com",
+      "login": "renovate[bot]"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889723"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889731"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889853"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889888"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889899"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/47783493976/job/146507889950"
+      }
+    ]
+  },
+  {
     "commitSha": "2a0b1c1184ccd3f37a24d5311c757de33aec55a0",
     "commitTimestamp": "2026-12-07T07:30:27Z",
     "commitMessage": "fix(core): stop importStatementRegex backtracking on long whitespace runs (#3945)",
