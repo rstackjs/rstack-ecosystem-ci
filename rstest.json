@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "2191dbc1e4936b1d8f7bda437ab3c91df8da377e",
+    "commitTimestamp": "2026-12-08T07:17:21Z",
+    "commitMessage": "fix(types): tighten RunOptions and keep CLI string widening on CommonOptions (#2267)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284070715"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071041"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071059"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071062"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071111"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071123"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071153"
+      },
+      {
+        "name": "examples",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48009605055/job/147284071221"
+      }
+    ]
+  },
+  {
     "commitSha": "ea22e958651065dccc1c4bbd8ef042571972d96c",
     "commitTimestamp": "2026-12-08T07:14:38Z",
     "commitMessage": "fix(core): omit global-only options from ProjectConfig and propagate passWithNoTests (#2266)",
