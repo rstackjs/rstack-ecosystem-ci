@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "5d3c965c2e6485c532447af27f63febfb4e2e0a7",
+    "commitTimestamp": "2026-12-08T06:30:59Z",
+    "commitMessage": "feat(theme/DocHeader): extract ejectable DocHeader component (#3920)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127229"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127344"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127345"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127364"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127365"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48002917925/job/147262127385"
+      }
+    ]
+  },
+  {
     "commitSha": "70c21eb1798cb5b043e9ae6a5d5a29ab869eb204",
     "commitTimestamp": "2026-12-07T11:57:02Z",
     "commitMessage": "refactor(ssg-md): unify remarkSplitMdx around mdast-util-to-markdown (#3947)",
