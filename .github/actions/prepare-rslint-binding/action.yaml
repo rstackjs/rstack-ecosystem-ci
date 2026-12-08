@@ -59,6 +59,9 @@ runs:
       env:
         # Ubuntu 26.04 mounts /tmp as a quota-limited tmpfs.
         GOTMPDIR: ${{ runner.temp }}/rslint-go
+        # Omit DWARF from compiled Go archives to reduce peak GOTMPDIR + GOCACHE
+        # disk usage while sharing the build cache across build:bin and dump_rule_schemas.
+        GOFLAGS: -gcflags=all=-dwarf=false
       run: |
         set -euo pipefail
         mkdir -p "$GOTMPDIR"
