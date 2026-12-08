@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "3980dab6afe169662baad8c5247843b0cac82871",
+    "commitTimestamp": "2026-12-08T07:36:50Z",
+    "commitMessage": "docs(ai): simplify the AGENTS.md example (#3948)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072095"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072164"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072178"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072328"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072441"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48014473107/job/147300072465"
+      }
+    ]
+  },
+  {
     "commitSha": "5d3c965c2e6485c532447af27f63febfb4e2e0a7",
     "commitTimestamp": "2026-12-08T06:30:59Z",
     "commitMessage": "feat(theme/DocHeader): extract ejectable DocHeader component (#3920)",
