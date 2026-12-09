@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "b576941e8e39540e0b81bca1e510608943dae24b",
+    "commitTimestamp": "2026-12-09T10:53:21Z",
+    "commitMessage": "fix(coverage-istanbul): report coverage for untested files that use global JSON (#2290)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225668"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225769"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225776"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225798"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225825"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242225835"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242226030"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48286417353/job/148242226046"
+      }
+    ]
+  },
+  {
     "commitSha": "87984d0493f53231d1b28317ce666531f99ff44b",
     "commitTimestamp": "2026-12-09T10:45:59Z",
     "commitMessage": "perf(core): reduce allocations when pruning the results cache (#2292)",
