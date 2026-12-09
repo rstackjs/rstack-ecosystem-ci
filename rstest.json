@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "654acd18fdb81f2aca8017ace29304d087bf75ac",
+    "commitTimestamp": "2026-12-09T10:43:28Z",
+    "commitMessage": "perf(core): skip cache key lookups when sequencing cold runs (#2294)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351205"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351210"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351333"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351414"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351419"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351433"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351443"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284475441/job/148235351496"
+      }
+    ]
+  },
+  {
     "commitSha": "36ec0a36b49d05a7c1e3e80a59c9b9445782ddd8",
     "commitTimestamp": "2026-12-09T10:41:05Z",
     "commitMessage": "perf(core): avoid splitting requests to detect inline loaders (#2293)",
