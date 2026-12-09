@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "8e58c661c0ff4505980bbda4bb1aba2610eb2177",
+    "commitTimestamp": "2026-12-09T05:40:10Z",
+    "commitMessage": "perf(theme/Overview): memoize sidebar groups and index overview modules (#3952)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165260"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165345"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165414"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165478"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165479"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237811336/job/148077165490"
+      }
+    ]
+  },
+  {
     "commitSha": "734d0bcda2789bba4bc63e188f8485cfbf532d5f",
     "commitTimestamp": "2026-12-09T05:34:14Z",
     "commitMessage": "perf(runtime): use O(1) lookup maps for route and page data resolution (#3951)",
