@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "87984d0493f53231d1b28317ce666531f99ff44b",
+    "commitTimestamp": "2026-12-09T10:45:59Z",
+    "commitMessage": "perf(core): reduce allocations when pruning the results cache (#2292)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236937772"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938071"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938105"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938122"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938130"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938232"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938237"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48284927813/job/148236938358"
+      }
+    ]
+  },
+  {
     "commitSha": "654acd18fdb81f2aca8017ace29304d087bf75ac",
     "commitTimestamp": "2026-12-09T10:43:28Z",
     "commitMessage": "perf(core): skip cache key lookups when sequencing cold runs (#2294)",
