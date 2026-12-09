@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "a37cf82fd286d0b6e3fc37969bc6bc0f68811336",
+    "commitTimestamp": "2026-12-09T06:44:39Z",
+    "commitMessage": "revert(theme/HoverGroup): restore opaque dropdown backgrounds (#3953)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554507"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554611"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554639"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554641"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554715"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48247511953/job/148109554724"
+      }
+    ]
+  },
+  {
     "commitSha": "8e58c661c0ff4505980bbda4bb1aba2610eb2177",
     "commitTimestamp": "2026-12-09T05:40:10Z",
     "commitMessage": "perf(theme/Overview): memoize sidebar groups and index overview modules (#3952)",
