@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "6f5e4d7b6fb360dede15dc960835223503878a75",
+    "commitTimestamp": "2026-12-09T09:29:30Z",
+    "commitMessage": "perf(reporter): skip pruning empty event buffers (#2285)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196104809"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196104915"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105034"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105040"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105078"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105116"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105126"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48273201907/job/148196105184"
+      }
+    ]
+  },
+  {
     "commitSha": "598688f92dfc0bb656fe99a9ed87ea2833c6a648",
     "commitTimestamp": "2026-12-09T09:29:21Z",
     "commitMessage": "perf(core): skip scanning files without an environment pragma (#2284)",
