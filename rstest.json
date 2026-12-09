@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "5a322f07b3ca149e4557bb47300ffeab07c3b7ca",
+    "commitTimestamp": "2026-12-09T13:35:30Z",
+    "commitMessage": "perf(reporter): filter invalid JUnit XML characters in one pass (#2295)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627054"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627081"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627090"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627220"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627239"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627260"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627390"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314064525/job/148338627426"
+      }
+    ]
+  },
+  {
     "commitSha": "b576941e8e39540e0b81bca1e510608943dae24b",
     "commitTimestamp": "2026-12-09T10:53:21Z",
     "commitMessage": "fix(coverage-istanbul): report coverage for untested files that use global JSON (#2290)",
