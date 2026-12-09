@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "d07c043e46f9a5e989ef38ffd4d58f26a1b68a72",
+    "commitTimestamp": "2026-12-09T08:25:45Z",
+    "commitMessage": "feat(deps): upgrade Rsbuild to 2.3.9 (#2080)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237070"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237091"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237133"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237134"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237161"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237221"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237265"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48262382736/job/148159237314"
+      }
+    ]
+  },
+  {
     "commitSha": "4bb87613e6ed2ff0237e40c79bab4298e9bc2429",
     "commitTimestamp": "2026-12-09T08:00:48Z",
     "commitMessage": "fix(plugin-dts): upgrade SWC Next to fix parser loading on Alpine (#2079)",
