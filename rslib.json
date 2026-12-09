@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "4bb87613e6ed2ff0237e40c79bab4298e9bc2429",
+    "commitTimestamp": "2026-12-09T08:00:48Z",
+    "commitMessage": "fix(plugin-dts): upgrade SWC Next to fix parser loading on Alpine (#2079)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147189843"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147189904"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147189920"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147189957"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147189978"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147190014"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147190018"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48258822525/job/148147190188"
+      }
+    ]
+  },
+  {
     "commitSha": "cef9902c24f04cc73309e6668c83e22085637437",
     "commitTimestamp": "2026-12-08T09:50:11Z",
     "commitMessage": "refactor(create-rslib): remove unused AGENTS.md search directories (#2078)",
