@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "734d0bcda2789bba4bc63e188f8485cfbf532d5f",
+    "commitTimestamp": "2026-12-09T05:34:14Z",
+    "commitMessage": "perf(runtime): use O(1) lookup maps for route and page data resolution (#3951)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676161"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676306"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676328"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676366"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676566"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48237064918/job/148074676574"
+      }
+    ]
+  },
+  {
     "commitSha": "6cda8db0c2c7970210b2a5b6cd9290c6074c738c",
     "commitTimestamp": "2026-12-09T05:17:04Z",
     "commitMessage": "perf(ssg-md): pre-index sidebar order when generating llms.txt (#3950)",
