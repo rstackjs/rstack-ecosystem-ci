@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "4f8d52a94cf440470293b86f00b92b83a50e5798",
+    "commitTimestamp": "2026-12-09T06:25:17Z",
+    "commitMessage": "fix(plugin-tailwindcss): ensure Tailwind loader runs after Less and Sass loaders (#9112)",
+    "author": {
+      "name": "AsyncIter",
+      "email": "intellild@outlook.com",
+      "login": "intellild"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441167"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441228"
+      },
+      {
+        "name": "plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441233"
+      },
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441259"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441310"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441374"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441403"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441458"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48243883748/job/148097441469"
+      }
+    ]
+  },
+  {
     "commitSha": "918cfbaae6248ee6fa880b1a3ce6d4fa825b13db",
     "commitTimestamp": "2026-12-09T06:05:22Z",
     "commitMessage": "feat(core): warn when built-in CSS ignores tools.styleLoader (#9114)",
