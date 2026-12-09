@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "7bea470ab7acdd750a5fb5826f75b5b5e1ca8c38",
+    "commitTimestamp": "2026-12-09T13:35:59Z",
+    "commitMessage": "perf(core): skip empty per-test hook groups (#2296)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635190"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635262"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635275"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635310"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635369"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635396"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635448"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48314349009/job/148339635604"
+      }
+    ]
+  },
+  {
     "commitSha": "5a322f07b3ca149e4557bb47300ffeab07c3b7ca",
     "commitTimestamp": "2026-12-09T13:35:30Z",
     "commitMessage": "perf(reporter): filter invalid JUnit XML characters in one pass (#2295)",
