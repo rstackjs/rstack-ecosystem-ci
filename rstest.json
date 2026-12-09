@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "cec16be86d298e98f3654a7a17fe0ea62f3d67c8",
+    "commitTimestamp": "2026-12-09T13:51:40Z",
+    "commitMessage": "perf(reporter): reuse normalized test results in JSON reports (#2298)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140578"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140688"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140878"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140903"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140941"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350140977"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350141083"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48317324658/job/148350141159"
+      }
+    ]
+  },
+  {
     "commitSha": "99bd059077f0180bef4e4d50eb7953775f2a77ef",
     "commitTimestamp": "2026-12-09T13:36:22Z",
     "commitMessage": "perf(reporter): avoid wrapping JUnit test case promises (#2297)",
