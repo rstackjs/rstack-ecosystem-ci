@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "6cda8db0c2c7970210b2a5b6cd9290c6074c738c",
+    "commitTimestamp": "2026-12-09T05:17:04Z",
+    "commitMessage": "perf(ssg-md): pre-index sidebar order when generating llms.txt (#3950)",
+    "author": {
+      "name": "Soon",
+      "email": "sooniter@gmail.com",
+      "login": "SoonIter"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385267"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385372"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385479"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385513"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385514"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48234882378/job/148067385715"
+      }
+    ]
+  },
+  {
     "commitSha": "00708f3ab2e6c09cee3cfa421e77cc0edcefd184",
     "commitTimestamp": "2026-12-09T04:00:11Z",
     "commitMessage": "fix(ssg-md): emit discovery links independently of the hint (#3917)",
