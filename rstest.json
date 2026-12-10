@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e6b04adce3d83b31563f768e0addb5f658571584",
+    "commitTimestamp": "2026-12-10T06:33:24Z",
+    "commitMessage": "perf(core): stop delivering static non-chunk assets to test workers (#2312)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730750"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730771"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730775"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730788"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730856"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952730920"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952731104"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48488336277/job/148952731124"
+      }
+    ]
+  },
+  {
     "commitSha": "fca60b62e6a8b78af95c049bc7db8f17f3f68e40",
     "commitTimestamp": "2026-12-10T06:06:36Z",
     "commitMessage": "fix(core): avoid retaining the compiler and dev server in asset loaders (#2310)",
