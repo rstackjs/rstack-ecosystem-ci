@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "ac1e99be9e81368b0e39c7be1a604eac9808326c",
+    "commitTimestamp": "2026-12-10T10:17:35Z",
+    "commitMessage": "fix(core): honor externalsType for automatic externals (#2320)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073199952"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200001"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200022"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200058"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200127"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200154"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200198"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48523814315/job/149073200249"
+      }
+    ]
+  },
+  {
     "commitSha": "900763bf8cdd9276dda3a94d33ebd6388caf8980",
     "commitTimestamp": "2026-12-10T09:47:25Z",
     "commitMessage": "chore(ci): use pnpm exec instead of npx in setup-playwright (#2319)",
