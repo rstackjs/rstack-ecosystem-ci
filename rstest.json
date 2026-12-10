@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "fca60b62e6a8b78af95c049bc7db8f17f3f68e40",
+    "commitTimestamp": "2026-12-10T06:06:36Z",
+    "commitMessage": "fix(core): avoid retaining the compiler and dev server in asset loaders (#2310)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535730"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535796"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535808"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535848"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535878"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535910"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942535922"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48485289757/job/148942536019"
+      }
+    ]
+  },
+  {
     "commitSha": "9a5172932b0dfe1ffa0bbba3de951d118428f0e1",
     "commitTimestamp": "2026-12-10T04:01:57Z",
     "commitMessage": "perf(coverage): skip cloning coverage map when no reporter consumes payload.coverage (#2309)",
