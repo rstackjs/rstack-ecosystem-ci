@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "207dd1fb5fb9d6f43483c4822077c5ac7272851e",
+    "commitTimestamp": "2026-12-10T07:40:22Z",
+    "commitMessage": "perf(core): close node worker pool before finalize in non-watch runs (#2314)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919375"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919421"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919441"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919482"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919483"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919484"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919507"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48497678304/job/148983919584"
+      }
+    ]
+  },
+  {
     "commitSha": "e6b04adce3d83b31563f768e0addb5f658571584",
     "commitTimestamp": "2026-12-10T06:33:24Z",
     "commitMessage": "perf(core): stop delivering static non-chunk assets to test workers (#2312)",
