@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "737a1879747214edd0fac4c2f2793066a19ea625",
+    "commitTimestamp": "2026-12-10T08:12:53Z",
+    "commitMessage": "perf(core): compress worker source maps and decode lazily (#2313)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612174"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612224"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612249"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612261"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612300"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612313"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612335"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48502671357/job/149000612349"
+      }
+    ]
+  },
+  {
     "commitSha": "207dd1fb5fb9d6f43483c4822077c5ac7272851e",
     "commitTimestamp": "2026-12-10T07:40:22Z",
     "commitMessage": "perf(core): close node worker pool before finalize in non-watch runs (#2314)",
