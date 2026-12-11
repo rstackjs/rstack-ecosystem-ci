@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "440f173236377dea34842cbd1ef8503a4f3d6f60",
+    "commitTimestamp": "2026-12-11T03:37:19Z",
+    "commitMessage": "perf(reporter): escape JUnit XML entities in one pass (#2302)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721215891"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216126"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216218"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216223"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216240"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216250"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216273"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48707185039/job/149721216314"
+      }
+    ]
+  },
+  {
     "commitSha": "639b33ee165ed1b7e1418b2c958bdcced589ef71",
     "commitTimestamp": "2026-12-11T03:15:48Z",
     "commitMessage": "perf(core): skip fixture bookkeeping for tests without fixtures (#2300)",
