@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "639b33ee165ed1b7e1418b2c958bdcced589ef71",
+    "commitTimestamp": "2026-12-11T03:15:48Z",
+    "commitMessage": "perf(core): skip fixture bookkeeping for tests without fixtures (#2300)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712061866"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062016"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062035"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062039"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062144"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062147"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062223"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48704481579/job/149712062571"
+      }
+    ]
+  },
+  {
     "commitSha": "fd61722daa407be2b1a8b14d2d88bebfa92860fe",
     "commitTimestamp": "2026-12-11T02:27:53Z",
     "commitMessage": "perf(reporter): only await JUnit cases with errors (#2303)",
