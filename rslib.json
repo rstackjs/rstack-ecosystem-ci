@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "f3394e7145c072c7414f1ab8ea301a8e76d99063",
+    "commitTimestamp": "2026-12-11T05:18:48Z",
+    "commitMessage": "perf(plugin-dts): skip extension rewriting for default .d.ts output (#2097)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368288"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368311"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368320"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368326"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368349"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368379"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368383"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48719862209/job/149763368440"
+      }
+    ]
+  },
+  {
     "commitSha": "1a85b025e35aa8b174dc8b68e661a50bb8ee984b",
     "commitTimestamp": "2026-12-10T12:04:19Z",
     "commitMessage": "refactor(plugin-dts): parse the TypeScript version once (#2095)",
