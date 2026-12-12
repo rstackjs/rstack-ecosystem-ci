@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "c8ef0e64563db089aab0b6de59d6f00acf54611e",
+    "commitTimestamp": "2026-12-12T13:17:51Z",
+    "commitMessage": "perf(core): reuse entry file paths across shared chunks (#2329)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656806"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656859"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656892"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656895"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656904"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656937"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656962"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/48978873543/job/150646656964"
+      }
+    ]
+  },
+  {
     "commitSha": "8fcd5fc56f230b33883650e5a3ec74dcfe24f1cd",
     "commitTimestamp": "2026-12-11T08:08:52Z",
     "commitMessage": "refactor(core): internalize flushOutputStreams and graduate @rstest/core/api (#2325)",
