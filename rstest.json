@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "dfed7a68c1fd6cf719795ea22add9e527608397c",
+    "commitTimestamp": "2026-12-14T09:58:36Z",
+    "commitMessage": "perf(browser): remove per-file page prewarm (#2348)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136477"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136528"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136604"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136683"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136728"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136813"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136824"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49259944800/job/151551136923"
+      }
+    ]
+  },
+  {
     "commitSha": "e1645aaf4d6b90c6d8470a090ba5dfc10574b772",
     "commitTimestamp": "2026-12-14T08:11:53Z",
     "commitMessage": "fix(browser): use real timers in client runtime and enforce via lint (#2346)",
