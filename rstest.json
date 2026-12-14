@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "d64e967d4f353009970f0417d150c4fa5c670ff6",
+    "commitTimestamp": "2026-12-14T07:48:08Z",
+    "commitMessage": "perf(core): build watch entry hash snapshots in one pass (#2341)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539335"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539345"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539448"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539458"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539554"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539606"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539647"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49240179522/job/151484539681"
+      }
+    ]
+  },
+  {
     "commitSha": "c1a9fd88ed8d23abe45cafdd2301ec407e253b8f",
     "commitTimestamp": "2026-12-14T06:24:02Z",
     "commitMessage": "perf(core): skip hook dispatch for empty per-test groups (#2333)",
