@@ -58,6 +58,64 @@
     ]
   },
   {
+    "commitSha": "138c94718b27b577c53fde613f5ca9550548a3b1",
+    "commitTimestamp": "2026-12-14T14:30:21Z",
+    "commitMessage": "perf(core): reuse cloned local metadata during test registration (#2342)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643299"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643308"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643399"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643422"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643482"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643560"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643650"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309706690/job/151723643651"
+      }
+    ]
+  },
+  {
     "commitSha": "a05834d696cdeae6235ce711439afa3d7e0d2c46",
     "commitTimestamp": "2026-12-14T14:16:44Z",
     "commitMessage": "perf(core): skip Promise.all for a single async reporter hook (#2338)",
