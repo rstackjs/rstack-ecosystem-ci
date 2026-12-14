@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "6c89881a0b1f4ee34fdefc92ab56e5c337c2f232",
+    "commitTimestamp": "2026-12-14T13:42:49Z",
+    "commitMessage": "perf(core): avoid copying afterEach groups for each test attempt (#2343)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700627832"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700627851"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700627861"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700627895"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700627898"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700628113"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700628123"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49303175874/job/151700628229"
+      }
+    ]
+  },
+  {
     "commitSha": "9578436bf62fe2af515f0723f5a161f9efc78c87",
     "commitTimestamp": "2026-12-14T13:37:18Z",
     "commitMessage": "perf(core): skip pending hook tracking for synchronous reporters (#2337)",
