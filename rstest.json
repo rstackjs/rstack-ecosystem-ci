@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "70954bb581d0bd29c8fe8dc74881f881790f5a83",
+    "commitTimestamp": "2026-12-14T05:50:43Z",
+    "commitMessage": "perf(core): reuse output paths across entries, assets and source maps (#2335)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428182913"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428182925"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428182931"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428182953"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428183081"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428183108"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428183112"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49222826372/job/151428183168"
+      }
+    ]
+  },
+  {
     "commitSha": "fe0aaa0c2c9f27072f8b8ca252f43d86e9564779",
     "commitTimestamp": "2026-12-14T05:49:18Z",
     "commitMessage": "perf(core): build full test names without intermediate arrays (#2334)",
