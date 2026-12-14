@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "ebfcb980c40007a53b84f64b3fd5f9aadab98c25",
+    "commitTimestamp": "2026-12-14T08:01:54Z",
+    "commitMessage": "fix(core): escape import identifier and path in flattenMdxContent regexes (#3963)",
+    "author": {
+      "name": "Ofri Peretz",
+      "email": "ofriperetzdev@gmail.com",
+      "login": "ofri-peretz"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291689"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291897"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291904"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291944"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291978"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49241018548/job/151487291979"
+      }
+    ]
+  },
+  {
     "commitSha": "2dc6f2b059bc7e0587a25fd9b3b0987d05c17b05",
     "commitTimestamp": "2026-12-11T09:13:20Z",
     "commitMessage": "chore: add \"type\": \"module\" to the root package.json (#3962)",
