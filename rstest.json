@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "9578436bf62fe2af515f0723f5a161f9efc78c87",
+    "commitTimestamp": "2026-12-14T13:37:18Z",
+    "commitMessage": "perf(core): skip pending hook tracking for synchronous reporters (#2337)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615195"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615285"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615307"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615315"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615346"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615555"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615607"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49301462653/job/151694615612"
+      }
+    ]
+  },
+  {
     "commitSha": "76d39b09efa82f8cfd5bbfee5e17874312b7a042",
     "commitTimestamp": "2026-12-14T13:32:02Z",
     "commitMessage": "perf(core): allocate screenshot title groups only for duplicate tests (#2340)",
