@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "a05834d696cdeae6235ce711439afa3d7e0d2c46",
+    "commitTimestamp": "2026-12-14T14:16:44Z",
+    "commitMessage": "perf(core): skip Promise.all for a single async reporter hook (#2338)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611028"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611065"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611073"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611156"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611158"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611162"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611197"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49307158826/job/151714611296"
+      }
+    ]
+  },
+  {
     "commitSha": "6c89881a0b1f4ee34fdefc92ab56e5c337c2f232",
     "commitTimestamp": "2026-12-14T13:42:49Z",
     "commitMessage": "perf(core): avoid copying afterEach groups for each test attempt (#2343)",
