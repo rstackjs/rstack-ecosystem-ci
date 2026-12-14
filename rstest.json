@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "76d39b09efa82f8cfd5bbfee5e17874312b7a042",
+    "commitTimestamp": "2026-12-14T13:32:02Z",
+    "commitMessage": "perf(core): allocate screenshot title groups only for duplicate tests (#2340)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648558"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648612"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648643"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648657"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648715"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648798"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682648902"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49298051222/job/151682649325"
+      }
+    ]
+  },
+  {
     "commitSha": "83fb9dec67f4998bff6d3b20ff49bde5d03cb6a2",
     "commitTimestamp": "2026-12-14T13:19:28Z",
     "commitMessage": "perf(core): populate asset records directly after batch reads (#2345)",
