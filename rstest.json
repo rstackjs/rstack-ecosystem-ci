@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "584b6c3aacc1dda3ace4980d35161b4bf467ff8f",
+    "commitTimestamp": "2026-12-14T14:30:38Z",
+    "commitMessage": "perf(core): skip duplicate screenshot title checks in Node (#2350)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723849975"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850027"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850110"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850181"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850197"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850283"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850286"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49309767748/job/151723850562"
+      }
+    ]
+  },
+  {
     "commitSha": "a05834d696cdeae6235ce711439afa3d7e0d2c46",
     "commitTimestamp": "2026-12-14T14:16:44Z",
     "commitMessage": "perf(core): skip Promise.all for a single async reporter hook (#2338)",
