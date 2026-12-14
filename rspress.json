@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "9d68876148a14f02fe944f25db1e81ec5867910f",
+    "commitTimestamp": "2026-12-14T11:40:21Z",
+    "commitMessage": "chore(deps): update rstack (#3965)",
+    "author": {
+      "name": "renovate[bot]",
+      "email": "29139614+renovate[bot]@users.noreply.github.com",
+      "login": "renovate[bot]"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310094"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310224"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310252"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310260"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310277"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49278044484/job/151613310315"
+      }
+    ]
+  },
+  {
     "commitSha": "ebfcb980c40007a53b84f64b3fd5f9aadab98c25",
     "commitTimestamp": "2026-12-14T08:01:54Z",
     "commitMessage": "fix(core): escape import identifier and path in flattenMdxContent regexes (#3963)",
