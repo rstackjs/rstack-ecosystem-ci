@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "58ea215ff46829a109ddca9ed93ad39b87e49e78",
+    "commitTimestamp": "2026-12-15T06:01:18Z",
+    "commitMessage": "fix(core): preserve bundleless cjs default imports from local esm (#2100)",
+    "author": {
+      "name": "mubarizmuradov",
+      "email": "89834456+mubarizmuradov@users.noreply.github.com",
+      "login": "mubarizmuradov"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923719"
+      },
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923782"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923799"
+      },
+      {
+        "name": "rspress",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923873"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923879"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923884"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306923905"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49475791957/job/152306924000"
+      }
+    ]
+  },
+  {
     "commitSha": "8049732dc258cdbf14e1e778a873b903247a1a41",
     "commitTimestamp": "2026-12-15T03:49:12Z",
     "commitMessage": "perf(plugin-dts): parallelize TypeScript 7 declaration writes (#2096)",
