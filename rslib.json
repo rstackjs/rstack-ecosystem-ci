@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e1592a83035dcdfd3b0770f16715ce4ef0581d5a",
+    "commitTimestamp": "2026-12-15T11:55:48Z",
+    "commitMessage": "fix(core): preserve bundleless redirects when outBase ends with a separator (#2105)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511624603"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511624795"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511624876"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511625010"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511625070"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511625075"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511625081"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49535792532/job/152511625150"
+      }
+    ]
+  },
+  {
     "commitSha": "546111830f614c30d2f08c7308cabafa1629297f",
     "commitTimestamp": "2026-12-15T10:45:56Z",
     "commitMessage": "refactor(core): separate bundleless external resolution from ESM interop (#2104)",
