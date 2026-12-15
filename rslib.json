@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "0005c0de4f0d54b6257e9074ebc2feddb017b7b1",
+    "commitTimestamp": "2026-12-15T08:03:16Z",
+    "commitMessage": "fix(core): respect import and require conditions in bundleless builds (#2103)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368238948"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368238995"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239019"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239048"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239132"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239137"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239181"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494272075/job/152368239189"
+      }
+    ]
+  },
+  {
     "commitSha": "00f5e07443411d7e3bb91f3f748a09914127d05d",
     "commitTimestamp": "2026-12-15T07:01:39Z",
     "commitMessage": "fix(core): preserve bundleless CJS interop with custom output extensions (#2102)",
