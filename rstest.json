@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "d463a673316ec4ba93fe6eb08b528592f37d4a8e",
+    "commitTimestamp": "2026-12-15T08:44:06Z",
+    "commitMessage": "perf(core): update only the assertion counter on each expect call (#2372)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391311893"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312039"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312057"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312104"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312196"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312232"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312308"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49501045203/job/152391312335"
+      }
+    ]
+  },
+  {
     "commitSha": "e0effc939f97ad2c9da6425f5aa97375b64dd77b",
     "commitTimestamp": "2026-12-15T08:08:47Z",
     "commitMessage": "perf(core): optimize --related via moduleGraph traversal and project pruning (#2374)",
