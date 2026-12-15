@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "d2be28b40abb37fb3fee8d09b088f97fe089af7f",
+    "commitTimestamp": "2026-12-15T12:21:12Z",
+    "commitMessage": "perf(core): avoid creating entry pairs when applying worker env (#2387)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983107"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983551"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983603"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983625"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983683"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983729"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983737"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49538749815/job/152521983775"
+      }
+    ]
+  },
+  {
     "commitSha": "0b35aab1fa91ae1f3db7ef6a3cc59ae390e6fd32",
     "commitTimestamp": "2026-12-15T11:36:25Z",
     "commitMessage": "perf(core): avoid an extra object spread when registering tests (#2383)",
