@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "07d42b20ce9959d17a194f8a705fcfda68b85e80",
+    "commitTimestamp": "2026-12-15T02:28:45Z",
+    "commitMessage": "perf(core): avoid a per-request callback in module externalization (#2361)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340547"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340632"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340648"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340711"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340791"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340799"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340887"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447196058/job/152211340936"
+      }
+    ]
+  },
+  {
     "commitSha": "711f3ce598c1581a76ad755491cddb0ac2c2b2ec",
     "commitTimestamp": "2026-12-15T02:24:21Z",
     "commitMessage": "perf(core): batch worker disk reads without per-asset async wrappers (#2359)",
