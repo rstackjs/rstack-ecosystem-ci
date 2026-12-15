@@ -1,5 +1,88 @@
 [
   {
+    "commitSha": "ec0e52f5018517a42aec40c8f3bc3b9260b0887e",
+    "commitTimestamp": "2026-12-15T14:53:35Z",
+    "commitMessage": "perf(javascript): speed up DependencyLocationAdvancer with memrchr, memchr_iter().count(), and end-pos cache (#17345)",
+    "author": {
+      "name": "ilyas akın",
+      "email": "ashnwor@gmail.com",
+      "login": "ilyasakin"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspack",
+      "name": "rspack"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635499"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635506"
+      },
+      {
+        "name": "devserver",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635508"
+      },
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635542"
+      },
+      {
+        "name": "_selftest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635587"
+      },
+      {
+        "name": "rsbuild-rsc-plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635594"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635600"
+      },
+      {
+        "name": "plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635605"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635607"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635611"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635636"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635761"
+      },
+      {
+        "name": "extension-js",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49569626126/job/152631635795"
+      }
+    ]
+  },
+  {
     "commitSha": "460e334bb58d82b2d366d233f2c6b3f4a11d01b9",
     "commitTimestamp": "2026-12-15T13:34:51Z",
     "commitMessage": "fix(watcher): retain context aliases for dangling file symlinks (#17419)",
