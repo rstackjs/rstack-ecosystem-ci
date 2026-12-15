@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "0b35aab1fa91ae1f3db7ef6a3cc59ae390e6fd32",
+    "commitTimestamp": "2026-12-15T11:36:25Z",
+    "commitMessage": "perf(core): avoid an extra object spread when registering tests (#2383)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472305"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472326"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472362"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472432"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472460"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472507"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472596"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49531695636/job/152497472823"
+      }
+    ]
+  },
+  {
     "commitSha": "ba4e08c5d66d0cd622afa7733fd404c2697d2a1b",
     "commitTimestamp": "2026-12-15T11:22:20Z",
     "commitMessage": "perf(core): read test environment comments in bounded batches (#2386)",
