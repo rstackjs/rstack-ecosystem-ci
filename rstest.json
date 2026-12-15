@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "50810524da3614a36863be728b8c659b3bc0261c",
+    "commitTimestamp": "2026-12-15T03:22:35Z",
+    "commitMessage": "fix(core): guard non-file and invalid file paths in renderFrameCodeFrame (#2351)",
+    "author": {
+      "name": "Matthew Costabile",
+      "email": "8616962+mattcosta7@users.noreply.github.com",
+      "login": "mattcosta7"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969849"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969881"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969888"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969894"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969956"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235969966"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235970001"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49454497532/job/152235970111"
+      }
+    ]
+  },
+  {
     "commitSha": "3831ded6fe20c3924b1c5efa1e2153287d268ef8",
     "commitTimestamp": "2026-12-15T02:31:11Z",
     "commitMessage": "perf(core): avoid creating callbacks for dependency pattern checks (#2362)",
