@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "3831ded6fe20c3924b1c5efa1e2153287d268ef8",
+    "commitTimestamp": "2026-12-15T02:31:11Z",
+    "commitMessage": "perf(core): avoid creating callbacks for dependency pattern checks (#2362)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214025991"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026001"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026017"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026021"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026050"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026080"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026092"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49447985022/job/152214026147"
+      }
+    ]
+  },
+  {
     "commitSha": "07d42b20ce9959d17a194f8a705fcfda68b85e80",
     "commitTimestamp": "2026-12-15T02:28:45Z",
     "commitMessage": "perf(core): avoid a per-request callback in module externalization (#2361)",
