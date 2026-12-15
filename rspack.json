@@ -1,5 +1,88 @@
 [
   {
+    "commitSha": "bf264da8fe0c681088baaad4cd7881c8c22c79c9",
+    "commitTimestamp": "2026-12-15T15:19:51Z",
+    "commitMessage": "perf(sources): optimize VLQ source map decoding and encoding (#17346)",
+    "author": {
+      "name": "ilyas akın",
+      "email": "ashnwor@gmail.com",
+      "login": "ilyasakin"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspack",
+      "name": "rspack"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279542"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279576"
+      },
+      {
+        "name": "rspress",
+        "status": "cancelled",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279628"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279645"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279653"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279679"
+      },
+      {
+        "name": "extension-js",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279700"
+      },
+      {
+        "name": "plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279718"
+      },
+      {
+        "name": "devserver",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279759"
+      },
+      {
+        "name": "rsbuild-rsc-plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279769"
+      },
+      {
+        "name": "_selftest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279773"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279800"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49575145126/job/152651279926"
+      }
+    ]
+  },
+  {
     "commitSha": "ec0e52f5018517a42aec40c8f3bc3b9260b0887e",
     "commitTimestamp": "2026-12-15T14:53:35Z",
     "commitMessage": "perf(javascript): speed up DependencyLocationAdvancer with memrchr, memchr_iter().count(), and end-pos cache (#17345)",
