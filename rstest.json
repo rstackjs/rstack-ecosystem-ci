@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "a14946b68289e3c69be34b59169cac85e4b00091",
+    "commitTimestamp": "2026-12-15T10:57:02Z",
+    "commitMessage": "perf(core): reuse native test paths within each file (#2382)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752582"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752604"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752744"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752755"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752906"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752924"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471752943"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49524304663/job/152471753047"
+      }
+    ]
+  },
+  {
     "commitSha": "0b88fe0daad3d8d625f1c3882d31a6b141edb19b",
     "commitTimestamp": "2026-12-15T10:42:56Z",
     "commitMessage": "perf(core): skip unused chunk and asset stats in getRsbuildStats (#2380)",
