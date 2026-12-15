@@ -58,6 +58,64 @@
     ]
   },
   {
+    "commitSha": "0a904231958fd39152e6db9f38da12e5a59f897a",
+    "commitTimestamp": "2026-12-15T02:26:07Z",
+    "commitMessage": "perf(core): reduce allocations when tracking running tests (#2360)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697514"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697528"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697548"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697581"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697673"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697780"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697918"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49446728305/job/152209697996"
+      }
+    ]
+  },
+  {
     "commitSha": "711f3ce598c1581a76ad755491cddb0ac2c2b2ec",
     "commitTimestamp": "2026-12-15T02:24:21Z",
     "commitMessage": "perf(core): batch worker disk reads without per-asset async wrappers (#2359)",
