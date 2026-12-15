@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e0effc939f97ad2c9da6425f5aa97375b64dd77b",
+    "commitTimestamp": "2026-12-15T08:08:47Z",
+    "commitMessage": "perf(core): optimize --related via moduleGraph traversal and project pruning (#2374)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248298"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248329"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248368"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248389"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248413"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248434"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248440"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49494569222/job/152369248477"
+      }
+    ]
+  },
+  {
     "commitSha": "0bab6520a8b2acbd93129efcfe888eeddb631fcc",
     "commitTimestamp": "2026-12-15T07:47:51Z",
     "commitMessage": "perf(core): defer fork write promises until needed (#2375)",
