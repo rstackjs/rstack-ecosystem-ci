@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "c3642e1bdf6c07152603a44632f3a848d3ae18a8",
+    "commitTimestamp": "2026-12-16T10:41:10Z",
+    "commitMessage": "perf(core): shrink the CLI, worker and browser runtime bundles (#2397)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284572"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284625"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284639"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284642"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284659"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284737"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284775"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49777626409/job/153352284788"
+      }
+    ]
+  },
+  {
     "commitSha": "16ca9bc293a3c5a9faf2086393f65514293262d0",
     "commitTimestamp": "2026-12-16T09:51:02Z",
     "commitMessage": "perf: skip incremental compilation for one-shot browser and DOM builds (#2407)",
