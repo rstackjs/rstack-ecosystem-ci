@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "722f1ca0f21ff66a0fbbb60a82aa962026fd8c37",
+    "commitTimestamp": "2026-12-16T08:23:50Z",
+    "commitMessage": "fix(browser): use configured server.host for browser runner URLs (#2391)",
+    "author": {
+      "name": "Matthew Costabile",
+      "email": "8616962+mattcosta7@users.noreply.github.com",
+      "login": "mattcosta7"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347471"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347658"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347683"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347705"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347720"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347783"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347821"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49753171532/job/153269347852"
+      }
+    ]
+  },
+  {
     "commitSha": "4d54e8191b5daa14050f034aa1029986661d99e4",
     "commitTimestamp": "2026-12-16T06:50:30Z",
     "commitMessage": "perf(core): avoid initializing perf_hooks for worker timing (#2402)",
