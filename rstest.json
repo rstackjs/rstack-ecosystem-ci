@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "16ca9bc293a3c5a9faf2086393f65514293262d0",
+    "commitTimestamp": "2026-12-16T09:51:02Z",
+    "commitMessage": "perf: skip incremental compilation for one-shot browser and DOM builds (#2407)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140437"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140482"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140551"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140635"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140662"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140691"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140696"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49770611346/job/153328140898"
+      }
+    ]
+  },
+  {
     "commitSha": "01f6ba9bc4038b9f320dcc975553999bcc4d4ba7",
     "commitTimestamp": "2026-12-16T09:46:22Z",
     "commitMessage": "perf(browser): disable dev server compression by default (#2406)",
