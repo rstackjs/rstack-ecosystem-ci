@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "98a660087a337feba2d19d6683e8ea5e9111e0c4",
+    "commitTimestamp": "2026-12-16T05:51:23Z",
+    "commitMessage": "perf(core): skip cleanup notifications for empty fixture scopes (#2396)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162786"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162799"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162832"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162849"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162890"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162924"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193162972"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49729864232/job/153193163049"
+      }
+    ]
+  },
+  {
     "commitSha": "87711ca25fcf3dc4597d7d7880895ab1dcce2abd",
     "commitTimestamp": "2026-12-16T03:38:44Z",
     "commitMessage": "fix(browser): cache native crypto.randomUUID for dispatch request IDs (#2389)",
