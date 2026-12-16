@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "d3601c2a1e86963fadd4a234736e8062e930bff5",
+    "commitTimestamp": "2026-12-16T03:05:04Z",
+    "commitMessage": "perf(core): load node:v8 only for VM pools (#2398)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221392"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221491"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221558"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221572"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221584"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221659"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118221821"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49707075258/job/153118222006"
+      }
+    ]
+  },
+  {
     "commitSha": "7e5cdf2654b42e71334ad3f2dfabf88acde7fef4",
     "commitTimestamp": "2026-12-16T02:43:30Z",
     "commitMessage": "perf(core): avoid retaining oversized buffers for compressed source maps (#2395)",
