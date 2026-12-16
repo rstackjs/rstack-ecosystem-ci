@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "4d54e8191b5daa14050f034aa1029986661d99e4",
+    "commitTimestamp": "2026-12-16T06:50:30Z",
+    "commitMessage": "perf(core): avoid initializing perf_hooks for worker timing (#2402)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985633"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985651"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985671"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985700"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985705"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985715"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985788"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49738407514/job/153220985869"
+      }
+    ]
+  },
+  {
     "commitSha": "d6fc353aed0fec0065731a6b781997ad173649e1",
     "commitTimestamp": "2026-12-16T06:33:32Z",
     "commitMessage": "feat(browser): reuse worker pages with setupFiles under isolate: false (#2404)",
