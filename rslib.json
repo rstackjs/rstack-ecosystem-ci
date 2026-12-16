@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "7c18e91454d4ee5d047ac5a709ca8130dd13ded4",
+    "commitTimestamp": "2026-12-16T07:57:42Z",
+    "commitMessage": "fix(core): handle CSS Modules default imports in bundleless CommonJS builds (#2107)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254957894"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254957969"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254957974"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254957993"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254957998"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254958006"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254958075"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49748825814/job/153254958108"
+      }
+    ]
+  },
+  {
     "commitSha": "e1592a83035dcdfd3b0770f16715ce4ef0581d5a",
     "commitTimestamp": "2026-12-15T11:55:48Z",
     "commitMessage": "fix(core): preserve bundleless redirects when outBase ends with a separator (#2105)",
