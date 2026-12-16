@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "87711ca25fcf3dc4597d7d7880895ab1dcce2abd",
+    "commitTimestamp": "2026-12-16T03:38:44Z",
+    "commitMessage": "fix(browser): cache native crypto.randomUUID for dispatch request IDs (#2389)",
+    "author": {
+      "name": "Matthew Costabile",
+      "email": "8616962+mattcosta7@users.noreply.github.com",
+      "login": "mattcosta7"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060182"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060286"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060308"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060345"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060370"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060420"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060541"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/49711850282/job/153134060553"
+      }
+    ]
+  },
+  {
     "commitSha": "d3601c2a1e86963fadd4a234736e8062e930bff5",
     "commitTimestamp": "2026-12-16T03:05:04Z",
     "commitMessage": "perf(core): load node:v8 only for VM pools (#2398)",
