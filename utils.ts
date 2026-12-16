@@ -60,11 +60,12 @@ const monorepoPackagesCache: Partial<
   Record<MonorepoStack, { name: string; directory: string }[]>
 > = {};
 
-// Rsbuild publishes packages/*, but its pnpm workspace also includes E2E
-// fixtures that are not publishable packages (some intentionally have no name).
+// Rsbuild and Rsdoctor publish from packages/*, but their pnpm workspaces
+// also include test fixtures with unnamed package.json files.
 // Other stacks retain workspace discovery until their publish scope is verified.
 const STACK_PACKAGE_DIR: Partial<Record<MonorepoStack, string>> = {
   rsbuild: 'packages',
+  rsdoctor: 'packages',
 };
 
 interface RspackPackageInfo {
