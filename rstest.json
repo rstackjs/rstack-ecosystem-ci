@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "01b84f09f0b393d0fe50665769782a517c89d424",
+    "commitTimestamp": "2026-12-17T08:17:40Z",
+    "commitMessage": "fix(core): recognize expect.poll assertions consumed through catch and finally (#2414)",
+    "author": {
+      "name": "advance",
+      "email": "116934223+advance-hub@users.noreply.github.com",
+      "login": "advance-hub"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356412"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356451"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356477"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356580"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356601"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356693"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152356884"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50008646236/job/154152357061"
+      }
+    ]
+  },
+  {
     "commitSha": "ae90266bad5ead6a3888eb4c89940175184a60f2",
     "commitTimestamp": "2026-12-17T07:27:43Z",
     "commitMessage": "perf: skip debug log preparation in core and browser when disabled (#2412)",
