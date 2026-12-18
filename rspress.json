@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "614e62a71389a1c321cf9edee2e08c494418b867",
+    "commitTimestamp": "2026-12-18T10:11:46Z",
+    "commitMessage": "fix(theme/SidebarMenu): hide unavailable outline controls on overview pages (#3967)",
+    "author": {
+      "name": "song fang",
+      "email": "126148144+songftm@users.noreply.github.com",
+      "login": "songftm"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042158"
+      },
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042508"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042536"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042587"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042682"
+      },
+      {
+        "name": "rslib",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50274544645/job/155065042896"
+      }
+    ]
+  },
+  {
     "commitSha": "53bf5ba17fc6ba5db0af9952bf6aae2548323512",
     "commitTimestamp": "2026-12-16T03:33:49Z",
     "commitMessage": "chore(deps): update all patch dependencies (#3964)",
