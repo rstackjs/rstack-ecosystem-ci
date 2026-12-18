@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "dae315a931165919034cbc3ddf6991b03c8e6eb3",
+    "commitTimestamp": "2026-12-18T11:23:36Z",
+    "commitMessage": "perf(core): use Rspack directly for test environment prebundling (#2428)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101048792"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101048836"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101048887"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101048921"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101048945"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101049047"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101049054"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50285141445/job/155101049218"
+      }
+    ]
+  },
+  {
     "commitSha": "4a93dad603fc3e3d8489e811b711b2510ea69f7d",
     "commitTimestamp": "2026-12-18T10:01:55Z",
     "commitMessage": "perf: skip asset comparisons for one-shot in-memory builds (#2426)",
