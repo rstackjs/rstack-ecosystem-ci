@@ -58,6 +58,64 @@
     ]
   },
   {
+    "commitSha": "36739fd745c15e1f7c99ac2c2cb70ef706afbfa5",
+    "commitTimestamp": "2026-12-18T14:08:07Z",
+    "commitMessage": "perf(core): avoid allocating manifest entry pairs (#2425)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436450"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436529"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436761"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436764"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436765"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436806"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436845"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50312015744/job/155192436853"
+      }
+    ]
+  },
+  {
     "commitSha": "dae315a931165919034cbc3ddf6991b03c8e6eb3",
     "commitTimestamp": "2026-12-18T11:23:36Z",
     "commitMessage": "perf(core): use Rspack directly for test environment prebundling (#2428)",
