@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "f6fa8ed2dfb6ba079fd0df6d1ec01c335e55d9be",
+    "commitTimestamp": "2026-12-21T03:05:36Z",
+    "commitMessage": "fix(theme): avoid selection gaps at line ends in code block (#3117)",
+    "author": {
+      "name": "Amulet Kerria",
+      "email": "85992002+KazariEX@users.noreply.github.com",
+      "login": "KazariEX"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972347"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972463"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972466"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972500"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972537"
+      },
+      {
+        "name": "rslib",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50718781314/job/156505972554"
+      }
+    ]
+  },
+  {
     "commitSha": "614e62a71389a1c321cf9edee2e08c494418b867",
     "commitTimestamp": "2026-12-18T10:11:46Z",
     "commitMessage": "fix(theme/SidebarMenu): hide unavailable outline controls on overview pages (#3967)",
