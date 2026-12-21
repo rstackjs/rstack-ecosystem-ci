@@ -14,12 +14,16 @@ inputs:
     required: true
     default: 'main'
 outputs:
+  commit-sha:
+    description: 'The source commit used to build the binding'
+    value: ${{ steps.checkout.outputs.commit }}
   artifact-name:
     description: 'The name of the uploaded artifact'
 runs:
   using: composite
   steps:
     - name: Checkout Rspack repo
+      id: checkout
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
         repository: ${{ inputs.repository }}
