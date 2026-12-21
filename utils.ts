@@ -60,12 +60,13 @@ const monorepoPackagesCache: Partial<
   Record<MonorepoStack, { name: string; directory: string }[]>
 > = {};
 
-// Rsbuild and Rsdoctor publish from packages/*, but their pnpm workspaces
+// Rsbuild, Rsdoctor and Rspress publish from packages/*, but their pnpm workspaces
 // also include test fixtures with unnamed package.json files.
 // Other stacks retain workspace discovery until their publish scope is verified.
 const STACK_PACKAGE_DIR: Partial<Record<MonorepoStack, string>> = {
   rsbuild: 'packages',
   rsdoctor: 'packages',
+  rspress: 'packages',
 };
 
 interface RspackPackageInfo {
