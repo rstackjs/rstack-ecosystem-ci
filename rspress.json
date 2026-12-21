@@ -1,5 +1,53 @@
 [
   {
+    "commitSha": "ece8bd5b3e11e3237cdd28bdf296ade6d8d299ad",
+    "commitTimestamp": "2026-12-21T06:50:26Z",
+    "commitMessage": "chore(deps): update all patch dependencies (#3970)",
+    "author": {
+      "name": "renovate[bot]",
+      "email": "29139614+renovate[bot]@users.noreply.github.com",
+      "login": "renovate[bot]"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspress",
+      "name": "rspress"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663375"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663419"
+      },
+      {
+        "name": "rsbuild",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663578"
+      },
+      {
+        "name": "rspress-plugins",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663584"
+      },
+      {
+        "name": "rspack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663625"
+      },
+      {
+        "name": "rstest",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/50746268024/job/156592663632"
+      }
+    ]
+  },
+  {
     "commitSha": "f6fa8ed2dfb6ba079fd0df6d1ec01c335e55d9be",
     "commitTimestamp": "2026-12-21T03:05:36Z",
     "commitMessage": "fix(theme): avoid selection gaps at line ends in code block (#3117)",
