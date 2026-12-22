@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "0dbbcef773beee3ed6c50691065146f0ae933d75",
+    "commitTimestamp": "2026-12-22T08:37:13Z",
+    "commitMessage": "feat(browser-ui): polish browser mode UI layout and results view (#2436)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572040"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572055"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572132"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572184"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572271"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572309"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572375"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51013840613/job/157496572487"
+      }
+    ]
+  },
+  {
     "commitSha": "5a4a603a88f3a178ea9bdd1ad87a680c9a87dd89",
     "commitTimestamp": "2026-12-22T08:35:08Z",
     "commitMessage": "perf(core): avoid unnecessary VM worker restarts by rechecking heap usage after GC (#2434)",
