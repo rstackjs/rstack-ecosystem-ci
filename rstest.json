@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "5a4a603a88f3a178ea9bdd1ad87a680c9a87dd89",
+    "commitTimestamp": "2026-12-22T08:35:08Z",
+    "commitMessage": "perf(core): avoid unnecessary VM worker restarts by rechecking heap usage after GC (#2434)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207487"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207540"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207552"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207728"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207755"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207780"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207867"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51012840442/job/157493207911"
+      }
+    ]
+  },
+  {
     "commitSha": "a97a18698e6152c99ae37e35ea4a35cc0edb00d1",
     "commitTimestamp": "2026-12-22T07:51:26Z",
     "commitMessage": "fix(core): release expect.extend matchers between VM test files (#2437)",
