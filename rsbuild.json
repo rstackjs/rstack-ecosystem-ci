@@ -126,6 +126,69 @@
     ]
   },
   {
+    "commitSha": "f5712fb6d89e64bb577c28b250cd2030637e84cc",
+    "commitTimestamp": "2026-12-23T10:12:03Z",
+    "commitMessage": "fix(core): handle relative asset prefixes starting with http (#9193)",
+    "author": {
+      "name": "advance",
+      "email": "116934223+advance-hub@users.noreply.github.com",
+      "login": "advance-hub"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537295"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537396"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537502"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537577"
+      },
+      {
+        "name": "plugins",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537654"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537707"
+      },
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537784"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537877"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51319711677/job/158539537929"
+      }
+    ]
+  },
+  {
     "commitSha": "d0f0af603d52bbc611a569c7eb3c618dbb50a1ea",
     "commitTimestamp": "2026-12-23T09:48:33Z",
     "commitMessage": "refactor(plugin-less): support Rsbuild without the `css-raw` rule (#9228)",
