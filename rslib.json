@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "1659d5680a563f0036cd4d5a70905eb5b0885992",
+    "commitTimestamp": "2026-12-23T06:44:51Z",
+    "commitMessage": "fix(core): prevent exports.source from shadowing nested types conditions (#2122)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990477"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990478"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990492"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990529"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990635"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990640"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990688"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51268999319/job/158368990802"
+      }
+    ]
+  },
+  {
     "commitSha": "6a58cb48cd0eab93401abef921e090e96b3ba68c",
     "commitTimestamp": "2026-12-23T04:03:49Z",
     "commitMessage": "fix(core): reject conflicting source export conditions (#2121)",
