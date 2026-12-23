@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "80e512c9a858de93db24f5867b78c9743b379663",
+    "commitTimestamp": "2026-12-23T06:24:57Z",
+    "commitMessage": "chore(deps): update Rsbuild and Rspack to 2.4.0-rc.0 (#2442)",
+    "author": {
+      "name": "Jiahan Chen",
+      "email": "chenjiahan.jait@bytedance.com",
+      "login": "chenjiahan"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358659995"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358659998"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660063"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660097"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660153"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660167"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660233"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51265845973/job/158358660304"
+      }
+    ]
+  },
+  {
     "commitSha": "51bd5b171a32f34cfb00bfd2ea8299aa547fb31a",
     "commitTimestamp": "2026-12-22T11:09:13Z",
     "commitMessage": "perf(core): sort test entries directly without cached hints (#2423)",
