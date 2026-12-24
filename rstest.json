@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "23c003de527895c3f90750b10ac5d325e769c37b",
+    "commitTimestamp": "2026-12-24T10:22:44Z",
+    "commitMessage": "chore(deps): exempt @rspack-canary/* from pnpm's minimum release age (#2462)",
+    "author": {
+      "name": "pshu",
+      "email": "stormslowly@gmail.com",
+      "login": "stormslowly"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820406"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820446"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820455"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820505"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820537"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820676"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820716"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51564864086/job/159368820727"
+      }
+    ]
+  },
+  {
     "commitSha": "ad8ad13f4bc6f6254a4f7772ed5cbecea89472b0",
     "commitTimestamp": "2026-12-24T08:56:05Z",
     "commitMessage": "fix(browser): fail the headless run when navigation replaces the runner document (#2458)",
