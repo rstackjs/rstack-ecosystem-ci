@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "89968ccc6e3513f6def20b3f7b1631acf0eb28fe",
+    "commitTimestamp": "2026-12-24T05:03:44Z",
+    "commitMessage": "chore(deps): upgrade Rstest to v1.0.0 (#2123)",
+    "author": {
+      "name": "9aoy",
+      "email": "gaoyuan.1226@bytedance.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588070"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588072"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588074"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588111"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588145"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588194"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588218"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51514519932/job/159203588294"
+      }
+    ]
+  },
+  {
     "commitSha": "1659d5680a563f0036cd4d5a70905eb5b0885992",
     "commitTimestamp": "2026-12-23T06:44:51Z",
     "commitMessage": "fix(core): prevent exports.source from shadowing nested types conditions (#2122)",
