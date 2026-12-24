@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "22ea4bf944359df919f9a431219002ca25e43e2c",
+    "commitTimestamp": "2026-12-24T12:48:15Z",
+    "commitMessage": "fix(core): preserve existing environment variables during loadEnv cleanup (#9192)",
+    "author": {
+      "name": "advance",
+      "email": "116934223+advance-hub@users.noreply.github.com",
+      "login": "advance-hub"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271072"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271088"
+      },
+      {
+        "name": "plugins",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271099"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271140"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271222"
+      },
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271228"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271266"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271280"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51588352826/job/159447271387"
+      }
+    ]
+  },
+  {
     "commitSha": "c924a9c746f089b93a2ae1e46efb662f8a3d2d69",
     "commitTimestamp": "2026-12-23T10:32:30Z",
     "commitMessage": "release: @rsbuild/plugin-sass v2.1.1 (#9232)",
