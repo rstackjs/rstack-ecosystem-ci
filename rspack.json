@@ -83,6 +83,89 @@
     ]
   },
   {
+    "commitSha": "6fbbd8f14ffe7cd62fdc0ef482e8eee26f4576bd",
+    "commitTimestamp": "2026-12-25T08:50:22Z",
+    "commitMessage": "perf(css): fast-path CSS Modules local definitions, export generation, and ICSS symbol hashing (#17784)",
+    "author": {
+      "name": "Jakub",
+      "email": "36169811+jaknas@users.noreply.github.com",
+      "login": "jaknas"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspack",
+      "name": "rspack"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "_selftest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846397"
+      },
+      {
+        "name": "devserver",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846403"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846405"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846413"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846421"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846428"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846439"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846443"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846464"
+      },
+      {
+        "name": "rsbuild-rsc-plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846471"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846480"
+      },
+      {
+        "name": "extension-js",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846488"
+      },
+      {
+        "name": "plugin",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51758697025/job/160008846493"
+      }
+    ]
+  },
+  {
     "commitSha": "97d1050ba0ecf9b55aaebd09faa86e9c895bd092",
     "commitTimestamp": "2026-12-25T08:48:01Z",
     "commitMessage": "fix(watcher): preserve resolved directory timestamps for mixed symlink watches (#18244)",
