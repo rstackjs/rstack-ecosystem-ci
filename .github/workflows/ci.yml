@@ -37,8 +37,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/build-rsbuild
-      - if: matrix.suite == 'lynx-stack'
-        uses: ./.github/actions/setup-lynx-rust
       - name: Install
         run: pnpm install --frozen-lockfile --prefer-offline
       - name: Expose GitHub Runtime
@@ -75,8 +73,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/build-rslib
-      - if: matrix.suite == 'lynx-stack'
-        uses: ./.github/actions/setup-lynx-rust
       - name: Install
         run: |
           corepack enable
@@ -202,8 +198,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: ./.github/actions/build-rspack
-      - if: matrix.suite == 'lynx-stack'
-        uses: ./.github/actions/setup-lynx-rust
       - name: Install
         run: pnpm install --frozen-lockfile --prefer-offline
       - name: Check
