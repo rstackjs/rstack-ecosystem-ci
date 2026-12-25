@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e5249146cd52758c5ce435d783e98e3b907ce987",
+    "commitTimestamp": "2026-12-25T06:10:09Z",
+    "commitMessage": "fix(core): avoid reading properties of mock return values when detecting promises (#2471)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940237"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940240"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940273"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940293"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940327"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940329"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940348"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737338435/job/159939940409"
+      }
+    ]
+  },
+  {
     "commitSha": "37e5699a087a21acf930acc76df7e52c7fcefdcf",
     "commitTimestamp": "2026-12-25T06:08:44Z",
     "commitMessage": "fix(core): preserve mock call receivers in VM pools (#2473)",
