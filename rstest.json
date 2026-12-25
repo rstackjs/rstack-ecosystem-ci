@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "58e6429f98af83d9a0eee44c34da1f8978b2640e",
+    "commitTimestamp": "2026-12-25T10:03:14Z",
+    "commitMessage": "perf(core): skip redundant worker teardown waits (#2483)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984784"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984817"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984883"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984908"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984919"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984991"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041984994"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51769113858/job/160041985065"
+      }
+    ]
+  },
+  {
     "commitSha": "4147c98655ec8453b735cc0aa4f2c0d972711c0a",
     "commitTimestamp": "2026-12-25T09:57:14Z",
     "commitMessage": "perf(coverage-v8): avoid restarting precise coverage in reused workers (#2482)",
