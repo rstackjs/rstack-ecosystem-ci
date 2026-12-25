@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "4147c98655ec8453b735cc0aa4f2c0d972711c0a",
+    "commitTimestamp": "2026-12-25T09:57:14Z",
+    "commitMessage": "perf(coverage-v8): avoid restarting precise coverage in reused workers (#2482)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039943960"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039943985"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944038"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944063"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944086"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944128"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944138"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51768472690/job/160039944144"
+      }
+    ]
+  },
+  {
     "commitSha": "03806eba0f6ebdbc01339a9305e49ea91f7547f0",
     "commitTimestamp": "2026-12-25T09:17:39Z",
     "commitMessage": "feat(core): attach browser failure screenshots to TestResult and reporters (#2478)",
