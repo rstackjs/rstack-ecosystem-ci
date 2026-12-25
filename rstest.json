@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "825e188e2704232b3fd24728eb93f38261e7017c",
+    "commitTimestamp": "2026-12-25T10:35:49Z",
+    "commitMessage": "fix(browser): silence Rsbuild info logs on stdout in Browser Mode (#2486)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835534"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835620"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835671"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835720"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835766"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835823"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835912"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51771539709/job/160049835956"
+      }
+    ]
+  },
+  {
     "commitSha": "58e6429f98af83d9a0eee44c34da1f8978b2640e",
     "commitTimestamp": "2026-12-25T10:03:14Z",
     "commitMessage": "perf(core): skip redundant worker teardown waits (#2483)",
