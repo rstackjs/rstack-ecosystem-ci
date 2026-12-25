@@ -12,7 +12,7 @@ export async function test(options: RunOptions) {
     workspace: tmp,
     repo: 'lynx-family/lynx-stack',
     branch: process.env.LYNX_STACK_REF ?? 'main',
-    beforeBuild: 'rustup target add wasm32-unknown-unknown',
+    beforeBuild: 'rustup toolchain install --no-self-update',
     // TODO(colinaaa): enable Lynx for Web tests
     build: 'pnpm turbo build',
     test: 'pnpm run test --silent',
