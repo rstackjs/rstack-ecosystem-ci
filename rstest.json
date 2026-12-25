@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "0e896f18955ffaa1523d0e25da7c289afe31916b",
+    "commitTimestamp": "2026-12-25T03:58:44Z",
+    "commitMessage": "perf(core): reuse shared ESM chunks across files under isolate: false (#2464)",
+    "author": {
+      "name": "Adam Misiorny",
+      "email": "adam.misiorny@gmail.com",
+      "login": "adam187"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887588861"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887588873"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887588881"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887588884"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887589069"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887589131"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887589348"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51721052904/job/159887589634"
+      }
+    ]
+  },
+  {
     "commitSha": "23c003de527895c3f90750b10ac5d325e769c37b",
     "commitTimestamp": "2026-12-24T10:22:44Z",
     "commitMessage": "chore(deps): exempt @rspack-canary/* from pnpm's minimum release age (#2462)",
