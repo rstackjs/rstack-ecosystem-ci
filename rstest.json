@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "37e5699a087a21acf930acc76df7e52c7fcefdcf",
+    "commitTimestamp": "2026-12-25T06:08:44Z",
+    "commitMessage": "fix(core): preserve mock call receivers in VM pools (#2473)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340137"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340154"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340181"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340210"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340212"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340236"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340301"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51737146443/job/159939340361"
+      }
+    ]
+  },
+  {
     "commitSha": "0e896f18955ffaa1523d0e25da7c289afe31916b",
     "commitTimestamp": "2026-12-25T03:58:44Z",
     "commitMessage": "perf(core): reuse shared ESM chunks across files under isolate: false (#2464)",
