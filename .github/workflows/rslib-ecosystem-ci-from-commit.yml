@@ -78,6 +78,8 @@ jobs:
         with:
           repository: ${{ inputs.repo }}
           ref: ${{ inputs.commitSHA }}
+      - if: inputs.suite == 'lynx-stack'
+        uses: ./.github/actions/setup-lynx-rust
       - run: pnpm i --frozen-lockfile
       - name: Expose GitHub Runtime
         uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4
@@ -114,11 +116,12 @@ jobs:
     name: execute-all (${{ matrix.suite }})
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1
       - uses: ./.github/actions/build-rslib
         with:
           repository: ${{ inputs.repo }}
           ref: ${{ inputs.commitSHA }}
+      - if: matrix.suite == 'lynx-stack'
+        uses: ./.github/actions/setup-lynx-rust
       - run: pnpm i --frozen-lockfile
       - name: Expose GitHub Runtime
         uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4
