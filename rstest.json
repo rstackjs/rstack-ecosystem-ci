@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "24bb959f06755cee3b8cbe146327af37cb336b7b",
+    "commitTimestamp": "2026-12-25T09:06:52Z",
+    "commitMessage": "fix(adapter-rspack): preserve Rstest test bundle format (#2474)",
+    "author": {
+      "name": "caot60002",
+      "email": "caot60002@gmail.com",
+      "login": "caot60002"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767319"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767329"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767338"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767443"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767446"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767501"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767533"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51760627912/job/160014767553"
+      }
+    ]
+  },
+  {
     "commitSha": "b43dfbdd2bca2e9dcec095bbfb78946a62797d2c",
     "commitTimestamp": "2026-12-25T08:54:06Z",
     "commitMessage": "fix(core): restore spies between test files in reused workers (#2481)",
