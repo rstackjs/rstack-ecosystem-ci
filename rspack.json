@@ -83,6 +83,89 @@
     ]
   },
   {
+    "commitSha": "9dcb50903b79a346f0e6513575b9311bca31c8fe",
+    "commitTimestamp": "2026-12-25T00:46:14Z",
+    "commitMessage": "fix(browser): upgrade @napi-rs/wasm-runtime to 1.3.1 (#18203)",
+    "author": {
+      "name": "Lenin Mookiah",
+      "email": "leninworld@users.noreply.github.com",
+      "login": "leninworld"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rspack",
+      "name": "rspack"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562",
+    "overallStatus": "cancelled",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545571"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545583"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545621"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545629"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "cancelled",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545636"
+      },
+      {
+        "name": "devserver",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545638"
+      },
+      {
+        "name": "rsbuild-rsc-plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545654"
+      },
+      {
+        "name": "_selftest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545664"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545668"
+      },
+      {
+        "name": "extension-js",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545674"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545685"
+      },
+      {
+        "name": "plugin",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545710"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51696796562/job/159808545862"
+      }
+    ]
+  },
+  {
     "commitSha": "97c0c87419825c875597a8fef3fb12ac7e36f580",
     "commitTimestamp": "2026-12-25T00:21:49Z",
     "commitMessage": "perf(core): reuse the parent module when grouping dependencies (#18190)",
