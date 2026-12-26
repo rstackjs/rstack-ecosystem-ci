@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "b1460aff770cf5c279ca62c96d0d220d805e90cd",
+    "commitTimestamp": "2026-12-26T15:20:05Z",
+    "commitMessage": "fix(core): run onTestFinished callbacks in reverse order (#2493)",
+    "author": {
+      "name": "Andy",
+      "email": "dynamiteandy@gmail.com",
+      "login": "DynamiteAndy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858389"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858406"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858409"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858449"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858492"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858543"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858568"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/51967284315/job/160673858668"
+      }
+    ]
+  },
+  {
     "commitSha": "1f2ccbc819d8ae90a35b6fcc1cecdbd844fc8ed5",
     "commitTimestamp": "2026-12-26T10:14:50Z",
     "commitMessage": "feat(playwright): attach Playwright trace artifacts to TestResult and reporters (#2489)",
