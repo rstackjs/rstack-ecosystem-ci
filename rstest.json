@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "720de912660a7054f9b848805c5d8a1ee64f10d0",
+    "commitTimestamp": "2026-12-28T07:02:10Z",
+    "commitMessage": "perf(core): share one async storage across files in reused workers (#2499)",
+    "author": {
+      "name": "dm.choi",
+      "email": "dm.choi.dev@gmail.com",
+      "login": "dmchoi77"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562617998"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618112"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618126"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618138"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618150"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618177"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618201"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52244903471/job/161562618311"
+      }
+    ]
+  },
+  {
     "commitSha": "05b354168a2bede6681f5ff918560dc72c9538ae",
     "commitTimestamp": "2026-12-28T06:40:31Z",
     "commitMessage": "fix(core): keep Headers instances passed to happy-dom Response and Request (#2501)",
