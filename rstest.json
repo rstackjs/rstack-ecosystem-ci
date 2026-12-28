@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "12a8342be9b23aa5f17d60bdee38e73b178ea739",
+    "commitTimestamp": "2026-12-28T10:04:25Z",
+    "commitMessage": "docs(harness): consolidate AGENTS.md fleet and remove harness doc checker (#2485)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524712"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524801"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524829"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524836"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524875"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524896"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654524952"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52273051203/job/161654525003"
+      }
+    ]
+  },
+  {
     "commitSha": "f8ad8565a3913c0f0f4b7e193fce0dc3acb790c1",
     "commitTimestamp": "2026-12-28T09:45:56Z",
     "commitMessage": "fix(core): replace repeated setup registrations for expect extensions (#2508)",
