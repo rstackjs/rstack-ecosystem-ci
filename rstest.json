@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "f3b808f5984b033c2610cfc075de1b2789ee97d2",
+    "commitTimestamp": "2026-12-28T11:50:12Z",
+    "commitMessage": "fix(coverage-istanbul): preserve hit counts across reused workers (#2509)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323544"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323669"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323733"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323775"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323814"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323839"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707323856"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288914677/job/161707324004"
+      }
+    ]
+  },
+  {
     "commitSha": "c207438ec6342fa6e65bfe951e18b2f8c99256e9",
     "commitTimestamp": "2026-12-28T11:29:17Z",
     "commitMessage": "fix(browser): skip duplicate failure screenshots on toMatchScreenshot mismatch (#2507)",
