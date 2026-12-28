@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "f8ad8565a3913c0f0f4b7e193fce0dc3acb790c1",
+    "commitTimestamp": "2026-12-28T09:45:56Z",
+    "commitMessage": "fix(core): replace repeated setup registrations for expect extensions (#2508)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650292833"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293035"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293050"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293092"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293139"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293154"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293198"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52271773993/job/161650293228"
+      }
+    ]
+  },
+  {
     "commitSha": "7daacff3ee4ae3aa05aa1e1c9cf9e16fe71af6b2",
     "commitTimestamp": "2026-12-28T09:05:27Z",
     "commitMessage": "perf(core): reduce per-file timer overhead in reused workers (#2505)",
