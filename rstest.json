@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e39087a19da329de9f334f2ea99cdf7503552568",
+    "commitTimestamp": "2026-12-28T08:23:31Z",
+    "commitMessage": "perf(core): keep assets in reused workers under isolate: false (#2496)",
+    "author": {
+      "name": "Adam Misiorny",
+      "email": "adam.misiorny@gmail.com",
+      "login": "adam187"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554116"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554388"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554419"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554444"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554488"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554490"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554518"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52260389820/job/161612554659"
+      }
+    ]
+  },
+  {
     "commitSha": "09eb65d22b77d2ae7eec77e5edb9f168430b06f2",
     "commitTimestamp": "2026-12-28T08:11:03Z",
     "commitMessage": "fix(core): clear per-context module caches during VM teardown (#2504)",
