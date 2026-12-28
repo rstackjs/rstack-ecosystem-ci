@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "c207438ec6342fa6e65bfe951e18b2f8c99256e9",
+    "commitTimestamp": "2026-12-28T11:29:17Z",
+    "commitMessage": "fix(browser): skip duplicate failure screenshots on toMatchScreenshot mismatch (#2507)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588289"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588457"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588478"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588535"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588574"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588655"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588675"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52285707001/job/161696588713"
+      }
+    ]
+  },
+  {
     "commitSha": "12a8342be9b23aa5f17d60bdee38e73b178ea739",
     "commitTimestamp": "2026-12-28T10:04:25Z",
     "commitMessage": "docs(harness): consolidate AGENTS.md fleet and remove harness doc checker (#2485)",
