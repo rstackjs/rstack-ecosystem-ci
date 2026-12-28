@@ -58,6 +58,64 @@
     ]
   },
   {
+    "commitSha": "cd1cffba3f770cf957bdb321d5c821b432fe1fbf",
+    "commitTimestamp": "2026-12-28T11:49:47Z",
+    "commitMessage": "perf(core): keep reused workers when environments alternate in the queue (#2495)",
+    "author": {
+      "name": "Adam Misiorny",
+      "email": "adam.misiorny@gmail.com",
+      "login": "adam187"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707109935"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110005"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110039"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110060"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110115"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110235"
+      },
+      {
+        "name": "modernjs",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110241"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52288845088/job/161707110313"
+      }
+    ]
+  },
+  {
     "commitSha": "c207438ec6342fa6e65bfe951e18b2f8c99256e9",
     "commitTimestamp": "2026-12-28T11:29:17Z",
     "commitMessage": "fix(browser): skip duplicate failure screenshots on toMatchScreenshot mismatch (#2507)",
