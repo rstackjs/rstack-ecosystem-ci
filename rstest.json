@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "21c1f2b760aa4ab85a1d9fcde55981d1f465bac8",
+    "commitTimestamp": "2026-12-28T07:55:52Z",
+    "commitMessage": "fix(core): close the happy-dom page during environment teardown (#2503)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605771"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605776"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605780"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605806"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605865"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594605938"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594606067"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52254907911/job/161594606121"
+      }
+    ]
+  },
+  {
     "commitSha": "039f011a3177e4f72604573008b887613505267a",
     "commitTimestamp": "2026-12-28T07:55:31Z",
     "commitMessage": "fix(core): avoid retaining VM contexts in the CommonJS bytecode cache (#2502)",
