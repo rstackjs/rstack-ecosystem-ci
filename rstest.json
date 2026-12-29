@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "cbe95801d806da28e5c0c219bdd3184b123a245b",
+    "commitTimestamp": "2026-12-29T07:27:24Z",
+    "commitMessage": "perf(coverage-v8): reuse the coverage provider across test files in non-isolated workers (#2514)",
+    "author": {
+      "name": "9aoy",
+      "email": "9aoyuao@gmail.com",
+      "login": "9aoy"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745720"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745748"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745781"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745864"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745932"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745968"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328745988"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52472941628/job/162328746084"
+      }
+    ]
+  },
+  {
     "commitSha": "eccbc3fdee2eadae74fd4b608463e8065ded6155",
     "commitTimestamp": "2026-12-29T06:22:53Z",
     "commitMessage": "perf(core): await DOM prebundles per project (#2513)",
