@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "e3eea14558acf9ae1912c5360f4a56d79c3e99b2",
+    "commitTimestamp": "2026-12-29T10:41:08Z",
+    "commitMessage": "fix(core): isolate onTestFinished and onTestFailed hooks per attempt (#2518)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788012"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788168"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788188"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788235"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788236"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788264"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788295"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52503688410/job/162431788312"
+      }
+    ]
+  },
+  {
     "commitSha": "2b851a1f6aa0a175c7c17e80b5e0df6122924a61",
     "commitTimestamp": "2026-12-29T10:24:49Z",
     "commitMessage": "fix(core): guard task location and timeout stack against structured Error.prepareStackTrace (#2517)",
