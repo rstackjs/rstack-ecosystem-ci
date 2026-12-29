@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "6b293e7890d1cf2f3e9bfef193052b0a92f6144a",
+    "commitTimestamp": "2026-12-29T12:48:43Z",
+    "commitMessage": "perf(config,discovery,hostfs,loader): optimize config matching, parallel target/config walking, unified stat cache, and project-service BFS pre-parsing (#2891)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674393"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674395"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674410"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674421"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674444"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674461"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674477"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674493"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674533"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52524256761/job/162519674588"
+      }
+    ]
+  },
+  {
     "commitSha": "e47b19f426ffded7170dd9431b5545e0caeebb01",
     "commitTimestamp": "2026-12-29T12:17:49Z",
     "commitMessage": "perf(utils,ruleruntime): eliminate O(N^2) scope scans, eager global loads, and hot allocations (#2888)",
