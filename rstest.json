@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "1c035884138cefc0037bffcbf862f26abdf103d3",
+    "commitTimestamp": "2026-12-29T05:43:26Z",
+    "commitMessage": "perf(core): stabilize persistent buildCache names (#2512)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001020"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001037"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001042"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001156"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001162"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001168"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001275"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52458669861/job/162282001277"
+      }
+    ]
+  },
+  {
     "commitSha": "f3b808f5984b033c2610cfc075de1b2789ee97d2",
     "commitTimestamp": "2026-12-28T11:50:12Z",
     "commitMessage": "fix(coverage-istanbul): preserve hit counts across reused workers (#2509)",
