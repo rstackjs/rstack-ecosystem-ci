@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "8aeaa917fe4ccb788db34ba3237f4f493abae0c2",
+    "commitTimestamp": "2026-12-29T08:23:57Z",
+    "commitMessage": "fix(core): attribute VM pool environment setup to envSetup trace phase (#2515)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128018"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128022"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128043"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128088"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128120"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128122"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128161"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52481256981/job/162356128214"
+      }
+    ]
+  },
+  {
     "commitSha": "cbe95801d806da28e5c0c219bdd3184b123a245b",
     "commitTimestamp": "2026-12-29T07:27:24Z",
     "commitMessage": "perf(coverage-v8): reuse the coverage provider across test files in non-isolated workers (#2514)",
