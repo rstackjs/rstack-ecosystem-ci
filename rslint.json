@@ -68,6 +68,74 @@
     ]
   },
   {
+    "commitSha": "48ee10fca19b3b6e098799f0d0965c1542b9e79e",
+    "commitTimestamp": "2026-12-29T12:46:24Z",
+    "commitMessage": "fix: propagate OverlayManifestFS, pool regexp2 matches, and harden package-name/JSDoc paths (#2887)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992049"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992074"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992075"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992082"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992114"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992122"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992189"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992213"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992220"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52523977223/job/162524992221"
+      }
+    ]
+  },
+  {
     "commitSha": "6d78f8873dc3fd74aa8b6f6467b63ad8479744b8",
     "commitTimestamp": "2026-12-29T12:33:31Z",
     "commitMessage": "perf(typeservice,estree,ipc,api,native): reduce hot-path allocations, scanning, and lock overhead (#2892)",
