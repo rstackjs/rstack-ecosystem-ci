@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "378f139dbb23274e8525183ab6794e98c5cce594",
+    "commitTimestamp": "2026-12-29T07:00:10Z",
+    "commitMessage": "perf(rules): eliminate quadratic walks, full-file pre-walks, and hot allocations across 10 core rules (#2875)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213741"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213746"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213758"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213759"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213763"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213782"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213789"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213795"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334213817"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52469124770/job/162334214046"
+      }
+    ]
+  },
+  {
     "commitSha": "8bb20fa98cc1c79765267ace8bc707c7b1fd2ef4",
     "commitTimestamp": "2026-12-29T06:45:38Z",
     "commitMessage": "perf(linter,utils,rules): align esregexp pooling, simpleVisitor EOF exits, and lazy rule gates (#2882)",
