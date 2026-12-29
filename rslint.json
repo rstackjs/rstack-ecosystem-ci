@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "6e4c0d995dc18f17c4ee26cece544e78be63a69b",
+    "commitTimestamp": "2026-12-29T07:07:19Z",
+    "commitMessage": "perf(program,loader,api,typeservice): extend reclaimable checker pools and trim program/typeservice hot paths (#2879)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800019"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800026"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800029"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800050"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800066"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800074"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800079"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800102"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800151"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52470060594/job/162334800168"
+      }
+    ]
+  },
+  {
     "commitSha": "378f139dbb23274e8525183ab6794e98c5cce594",
     "commitTimestamp": "2026-12-29T07:00:10Z",
     "commitMessage": "perf(rules): eliminate quadratic walks, full-file pre-walks, and hot allocations across 10 core rules (#2875)",
