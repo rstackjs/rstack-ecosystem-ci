@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "09cced54761927c6be88b8ad68601e34c874eddf",
+    "commitTimestamp": "2026-12-30T09:52:37Z",
+    "commitMessage": "perf(program): add lock-free single-flight caches, CachedByFS, and zero-dir-scan tsconfig reads (#2926)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636536"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636537"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636551"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636557"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636566"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636596"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636604"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636606"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636653"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52725606484/job/163201636701"
+      }
+    ]
+  },
+  {
     "commitSha": "d2b7ab9e9e446a4ad6a6b532e4323bf04fee0817",
     "commitTimestamp": "2026-12-30T09:37:33Z",
     "commitMessage": "perf(rule,linter,plugins): add autofix-pure CachedByEnvironment and shard-owned CheckerCache (#2924)",
