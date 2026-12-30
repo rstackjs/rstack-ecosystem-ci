@@ -68,6 +68,74 @@
     ]
   },
   {
+    "commitSha": "7cadbf84d343151c134510a5ddc8dc0cf38fb739",
+    "commitTimestamp": "2026-12-30T01:20:21Z",
+    "commitMessage": "perf(rules): eliminate hot identifier listeners, prune no-unused-vars, and fix rule O(N^2) paths (#2906)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964669"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964684"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964685"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964691"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964701"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964739"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964767"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964771"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964786"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653680691/job/162966964851"
+      }
+    ]
+  },
+  {
     "commitSha": "d95422361900e3b06210236d777fe7f5e77926c2",
     "commitTimestamp": "2026-12-29T20:47:28Z",
     "commitMessage": "perf(program,loader,linter): account external .d.ts memory, reclaim native shards, and cap outer NewProgram concurrency (#2911)",
