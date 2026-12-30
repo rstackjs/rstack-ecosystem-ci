@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "decc7b1b0c826e7ec5095f2643c2c79142c7c897",
+    "commitTimestamp": "2026-12-30T09:56:20Z",
+    "commitMessage": "perf(plugins,utils,cli): cache React component detection, speed up rule fast paths, and filter --quiet warnings before sort (#2929)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206438932"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206438976"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439024"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439030"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439044"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439047"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439085"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439090"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439105"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726846093/job/163206439114"
+      }
+    ]
+  },
+  {
     "commitSha": "09cced54761927c6be88b8ad68601e34c874eddf",
     "commitTimestamp": "2026-12-30T09:52:37Z",
     "commitMessage": "perf(program): add lock-free single-flight caches, CachedByFS, and zero-dir-scan tsconfig reads (#2926)",
