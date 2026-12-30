@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "f897757544ac452ec9687876374d3ee2c8a3d130",
+    "commitTimestamp": "2026-12-30T11:55:20Z",
+    "commitMessage": "feat(deps): upgrade Rsbuild to v2.4.0 (#2133)",
+    "author": {
+      "name": "Timeless0911",
+      "email": "daichenwei@bytedance.com",
+      "login": "Timeless0911"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslib",
+      "name": "rslib"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738373"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738410"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738411"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738412"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738450"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738483"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738520"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52744798879/job/163246738541"
+      }
+    ]
+  },
+  {
     "commitSha": "74ddb275063b1dcac035b76df127d3a55574ee25",
     "commitTimestamp": "2026-12-30T07:08:12Z",
     "commitMessage": "fix(plugin-dts): resolve aliases to emitted declarations when bundling types (#2132)",
