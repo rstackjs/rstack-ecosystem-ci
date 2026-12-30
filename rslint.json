@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "43b2a930c9bd20989d99b541f6cd0ca4baa1a1fd",
+    "commitTimestamp": "2026-12-30T03:50:37Z",
+    "commitMessage": "perf(eslint-plugin): wire native RpcSlotClient into WorkerTypeServices (#2913)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050084"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050088"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050098"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050116"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050123"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050127"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050137"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050150"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050161"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52674700087/job/163034050217"
+      }
+    ]
+  },
+  {
     "commitSha": "ec8ba49a82e1d2d7d7d1069f27f8bf05fe68444f",
     "commitTimestamp": "2026-12-30T03:32:25Z",
     "commitMessage": "perf(typescript,utils): optimize no-misused-promises, no-deprecated, and CheckThenableType hot paths (#2896)",
