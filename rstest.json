@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "0f7ae3643c3764116b5a41afce33939fc3cc0a49",
+    "commitTimestamp": "2026-12-30T18:46:07Z",
+    "commitMessage": "fix(core,playwright): evaluate test.fails across full attempt lifecycle (#2543)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490716935"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717265"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717280"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717296"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717326"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717399"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717485"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52816372060/job/163490717502"
+      }
+    ]
+  },
+  {
     "commitSha": "34436f5b7ffc490dc5f196eee8cfc4bf70c7e4c7",
     "commitTimestamp": "2026-12-30T17:26:18Z",
     "commitMessage": "fix(core): forward installGlobal property writes to environment window (#2538)",
