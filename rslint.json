@@ -68,6 +68,74 @@
     ]
   },
   {
+    "commitSha": "b6b7aaa620ac037d35426f7185244d39d7986ec7",
+    "commitTimestamp": "2026-12-30T09:54:10Z",
+    "commitMessage": "perf(eslint-plugin,native): reuse worker SHM scratch buffer, lazily decode tokens/comments, release frame.nodes, and transfer owned frames (#2923)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208805972"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208805994"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806021"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806025"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806069"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806078"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806082"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806088"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806113"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52726229709/job/163208806120"
+      }
+    ]
+  },
+  {
     "commitSha": "09cced54761927c6be88b8ad68601e34c874eddf",
     "commitTimestamp": "2026-12-30T09:52:37Z",
     "commitMessage": "perf(program): add lock-free single-flight caches, CachedByFS, and zero-dir-scan tsconfig reads (#2926)",
