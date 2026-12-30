@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "34436f5b7ffc490dc5f196eee8cfc4bf70c7e4c7",
+    "commitTimestamp": "2026-12-30T17:26:18Z",
+    "commitMessage": "fix(core): forward installGlobal property writes to environment window (#2538)",
+    "author": {
+      "name": "Vidit Jain",
+      "email": "viditjain180@gmail.com",
+      "login": "viditjain25"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442603958"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604152"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604225"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604237"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604273"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604282"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604373"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52802297242/job/163442604571"
+      }
+    ]
+  },
+  {
     "commitSha": "1bf5efbe27964e4888181dd9ef59b881a363b9e0",
     "commitTimestamp": "2026-12-30T13:45:34Z",
     "commitMessage": "fix(playwright): avoid off-by-one timeout on first assertion attempt (#2541)",
