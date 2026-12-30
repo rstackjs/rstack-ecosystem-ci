@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "d5e4ef9af4fdf12bf78c7de29b91d927f893a41d",
+    "commitTimestamp": "2026-12-30T09:58:26Z",
+    "commitMessage": "perf(utils,rule,plugins,rules): add lazy SourceTextIndex, CommentStore range queries, and file-cached LineColumnCursor (#2927)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623479"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623485"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623500"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623505"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623525"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623527"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623532"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623547"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623592"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52728080502/job/163215623613"
+      }
+    ]
+  },
+  {
     "commitSha": "decc7b1b0c826e7ec5095f2643c2c79142c7c897",
     "commitTimestamp": "2026-12-30T09:56:20Z",
     "commitMessage": "perf(plugins,utils,cli): cache React component detection, speed up rule fast paths, and filter --quiet warnings before sort (#2929)",
