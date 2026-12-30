@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "6173d6d888e971cc089973ddfe3142b185e65a24",
+    "commitTimestamp": "2026-12-30T01:21:53Z",
+    "commitMessage": "perf(lsp,hostfs): reuse parseCache and Programs in fixAll and optimize didChange and codeAction hot paths (#2910)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074116"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074129"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074180"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074198"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074221"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074261"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074266"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074272"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074314"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52653902748/job/162963074377"
+      }
+    ]
+  },
+  {
     "commitSha": "d95422361900e3b06210236d777fe7f5e77926c2",
     "commitTimestamp": "2026-12-29T20:47:28Z",
     "commitMessage": "perf(program,loader,linter): account external .d.ts memory, reclaim native shards, and cap outer NewProgram concurrency (#2911)",
