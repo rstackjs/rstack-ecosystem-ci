@@ -1,5 +1,63 @@
 [
   {
+    "commitSha": "1bf5efbe27964e4888181dd9ef59b881a363b9e0",
+    "commitTimestamp": "2026-12-30T13:45:34Z",
+    "commitMessage": "fix(playwright): avoid off-by-one timeout on first assertion attempt (#2541)",
+    "author": {
+      "name": "Max",
+      "email": "fi3ework@gmail.com",
+      "login": "fi3ework"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rstest",
+      "name": "rstest"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307519832"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307519891"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307519971"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307519988"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307520006"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307520066"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307520114"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52762784331/job/163307520133"
+      }
+    ]
+  },
+  {
     "commitSha": "7ae7d2499122099e202625c8f78353043e2a00d8",
     "commitTimestamp": "2026-12-30T13:23:10Z",
     "commitMessage": "perf(core): enable worker IPC pruning for custom reporters (#2529)",
