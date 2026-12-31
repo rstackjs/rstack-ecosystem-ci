@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "a81c458fcb0d65c10a1b3ef051928fd8c0160ab3",
+    "commitTimestamp": "2026-12-31T08:33:41Z",
+    "commitMessage": "perf(plugin-sass): skip resolve-url-loader for files without url() (#9252)",
+    "author": {
+      "name": "Patrick Hintermayer",
+      "email": "patrick@immometrica.com",
+      "login": "patrick-immometrica"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943354"
+      },
+      {
+        "name": "plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943372"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943399"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943419"
+      },
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943420"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943477"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943541"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943560"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52932320498/job/163877943742"
+      }
+    ]
+  },
+  {
     "commitSha": "686aaa1f4482a50caf32837342d6eeb482790396",
     "commitTimestamp": "2026-12-31T08:18:35Z",
     "commitMessage": "perf(core): reuse chunk data across pages for resource hints (#9253)",
