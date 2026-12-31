@@ -1,5 +1,68 @@
 [
   {
+    "commitSha": "686aaa1f4482a50caf32837342d6eeb482790396",
+    "commitTimestamp": "2026-12-31T08:18:35Z",
+    "commitMessage": "perf(core): reuse chunk data across pages for resource hints (#9253)",
+    "author": {
+      "name": "Patrick Hintermayer",
+      "email": "patrick@immometrica.com",
+      "login": "patrick-immometrica"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rsbuild",
+      "name": "rsbuild"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494",
+    "overallStatus": "failure",
+    "suites": [
+      {
+        "name": "rsbuild-plugin-cloudflare",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219124"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219177"
+      },
+      {
+        "name": "plugins",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219201"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219204"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219239"
+      },
+      {
+        "name": "lynx-stack",
+        "status": "failure",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219287"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219318"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219372"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52930299494/job/163871219430"
+      }
+    ]
+  },
+  {
     "commitSha": "7874cbf928a1b8a2ad487f60fbabdf3d68a174f5",
     "commitTimestamp": "2026-12-31T06:15:35Z",
     "commitMessage": "feat(core): add the `onConfigResolved` hook (#9264)",
