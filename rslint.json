@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "627e6f2155771646f9cdae29322033a5d4eb2b3b",
+    "commitTimestamp": "2026-12-31T11:47:53Z",
+    "commitMessage": "perf(loader,linter): decouple autofix checker reclamation and add pressure-gated pipelined GC (#2947)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961208"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961220"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961228"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961236"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961241"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961246"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961262"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961263"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961291"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/52959092979/job/163981961343"
+      }
+    ]
+  },
+  {
     "commitSha": "14ab982b5b62cb84eec4dce2a5c23668fcb67036",
     "commitTimestamp": "2026-12-31T11:16:26Z",
     "commitMessage": "perf(linter,sourceindex,import,jest,estree,eslint-plugin): follow-up cleanups, CachedByFS promotions, and hot-loop inlining (#2948)",
