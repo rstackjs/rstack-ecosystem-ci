@@ -30,7 +30,6 @@ export async function test(options: RunOptions) {
     'rstackjs/rsbuild-plugin-source-build',
     'rstackjs/rsbuild-plugin-styled-components',
     'rstackjs/rsbuild-plugin-stylus',
-    'rstackjs/rsbuild-plugin-tailwindcss',
     'rstackjs/rsbuild-plugin-template',
     'rstackjs/rsbuild-plugin-toml',
     'rstackjs/rsbuild-plugin-type-check',
