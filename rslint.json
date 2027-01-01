@@ -1,5 +1,73 @@
 [
   {
+    "commitSha": "a6dc13725feed3fec3c9b378fcd581ca674e9ba1",
+    "commitTimestamp": "2027-01-01T11:59:52Z",
+    "commitMessage": "perf(rules,plugins): add JSX/SubtreeFacts prefilters, lazy comments/line maps, and hot-path token/scope fixes (#2963)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487441"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487442"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487464"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487468"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487473"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487481"
+      },
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487502"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487507"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487524"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53135359965/job/164554487536"
+      }
+    ]
+  },
+  {
     "commitSha": "9400743c367109e51a57ceed02f2ac85b6adbb51",
     "commitTimestamp": "2027-01-01T10:35:55Z",
     "commitMessage": "refactor(utils,rule,program): unify lexical prefilter helpers, panic-safe single-flight caches, and promise-chain gating (#2962)",
