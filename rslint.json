@@ -68,6 +68,74 @@
     ]
   },
   {
+    "commitSha": "a11e69a9d4a48b148ed165d4e417e6d1cab1ceff",
+    "commitTimestamp": "2027-01-01T05:30:11Z",
+    "commitMessage": "perf(cli,program,loader,rule): enable per-batch lazy module resolution and skip binding for plugin-only root batches (#2950)",
+    "author": {
+      "name": "senze.fan",
+      "email": "151665030@qq.com",
+      "login": "fansenze"
+    },
+    "repository": {
+      "fullName": "web-infra-dev/rslint",
+      "name": "rslint"
+    },
+    "workflowRunUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796",
+    "overallStatus": "success",
+    "suites": [
+      {
+        "name": "rstest",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272142"
+      },
+      {
+        "name": "rspress",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272164"
+      },
+      {
+        "name": "rsdoctor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272169"
+      },
+      {
+        "name": "rstack-editor",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272181"
+      },
+      {
+        "name": "rslib",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272182"
+      },
+      {
+        "name": "rstack-cli",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272188"
+      },
+      {
+        "name": "rspack",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272192"
+      },
+      {
+        "name": "examples",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272196"
+      },
+      {
+        "name": "modernjs",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272198"
+      },
+      {
+        "name": "rsbuild",
+        "status": "success",
+        "logUrl": "https://github.com/rstackjs/rstack-ecosystem-ci/actions/runs/53094776796/job/164429272226"
+      }
+    ]
+  },
+  {
     "commitSha": "3b4b2874e0944386e36371aecc185dd58d1f47fb",
     "commitTimestamp": "2027-01-01T05:28:57Z",
     "commitMessage": "refactor(loader,moduleresolver,utils): fix PlanLoads snapshot rotation guard, drop unsafe PreparedOptions back-pointer, and fold sourceindex (#2954)",
